@@ -1,0 +1,4490 @@
+[
+ {
+  "id": 1,
+  "name": "ماسكارا Lash Princess من Essence",
+  "name_en": "Essence Mascara Lash Princess",
+  "brand": "Essence",
+  "category": "beauty",
+  "category_ar": "تجميل",
+  "description": "تمنحك ماسكارا إيسنس رموشاً كثيفة وطويلة لإطلالة درامية جذابة. تتميز بتركيبة تدوم طويلاً وخالية من المواد الضارة.",
+  "tags": [
+   "مكياج",
+   "ماسكارا",
+   "تجميل",
+   "رموش"
+  ],
+  "audience": "نساء",
+  "occasions": [
+   "يومي",
+   "مناسبات"
+  ],
+  "price": 7.0,
+  "old_price": 7.75,
+  "rating": 2.6,
+  "stock": 99,
+  "image": "/static/img/products/1.webp"
+ },
+ {
+  "id": 2,
+  "name": "باليت ظلال العيون مع مرآة من Glamour Beauty",
+  "name_en": "Eyeshadow Palette with Mirror",
+  "brand": "Glamour Beauty",
+  "category": "beauty",
+  "category_ar": "تجميل",
+  "description": "باليت ظلال عيون يوفر تشكيلة واسعة من الألوان المتميزة لإبداع إطلالات عيون مذهلة. مزود بمرآة مدمجة لسهولة الاستخدام أثناء التنقل.",
+  "tags": [
+   "مكياج",
+   "ظلال عيون",
+   "باليت",
+   "تجميل"
+  ],
+  "audience": "نساء",
+  "occasions": [
+   "مناسبات",
+   "يومي"
+  ],
+  "price": 14.25,
+  "old_price": 17.5,
+  "rating": 2.9,
+  "stock": 34,
+  "image": "/static/img/products/2.webp"
+ },
+ {
+  "id": 3,
+  "name": "بودرة تثبيت المكياج من Velvet Touch",
+  "name_en": "Powder Canister",
+  "brand": "Velvet Touch",
+  "category": "beauty",
+  "category_ar": "تجميل",
+  "description": "بودرة وجه ناعمة مصممة لتثبيت المكياج والتحكم باللمعان بفعالية. تتميز بتركيبة خفيفة وشفافة تمنحك مظهراً مطفياً ناعماً.",
+  "tags": [
+   "مكياج",
+   "بودرة وجه",
+   "تثبيت المكياج",
+   "تجميل"
+  ],
+  "audience": "نساء",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 10.75,
+  "old_price": 12.0,
+  "rating": 4.6,
+  "stock": 89,
+  "image": "/static/img/products/3.webp"
+ },
+ {
+  "id": 4,
+  "name": "أحمر شفاه أحمر من Chic Cosmetics",
+  "name_en": "Red Lipstick",
+  "brand": "Chic Cosmetics",
+  "category": "beauty",
+  "category_ar": "تجميل",
+  "description": "أحمر شفاه كلاسيكي جريء لإضافة لمسة لونية بارزة لشفتيك. يتميز بتركيبة كريمية غنية تمنحك ثباتاً ولوناً حيوياً يدوم طويلاً.",
+  "tags": [
+   "مكياج",
+   "أحمر شفاه",
+   "روج",
+   "تجميل"
+  ],
+  "audience": "نساء",
+  "occasions": [
+   "مناسبات",
+   "يومي"
+  ],
+  "price": 9.25,
+  "old_price": 10.5,
+  "rating": 4.4,
+  "stock": 91,
+  "image": "/static/img/products/4.webp"
+ },
+ {
+  "id": 5,
+  "name": "مناكير أحمر من Nail Couture",
+  "name_en": "Red Nail Polish",
+  "brand": "Nail Couture",
+  "category": "beauty",
+  "category_ar": "تجميل",
+  "description": "طلاء أظافر بلون أحمر غني ولامع لأظافر أنيقة وجذابة. يتميز بتركيبة سريعة الجفاف تمنحك نتيجة بجودة الصالونات في منزلك.",
+  "tags": [
+   "مناكير",
+   "طلاء أظافر",
+   "عناية بالأظافر",
+   "تجميل"
+  ],
+  "audience": "نساء",
+  "occasions": [
+   "يومي",
+   "مناسبات"
+  ],
+  "price": 6.25,
+  "old_price": 7.0,
+  "rating": 4.3,
+  "stock": 79,
+  "image": "/static/img/products/5.webp"
+ },
+ {
+  "id": 6,
+  "name": "عطر CK One من Calvin Klein",
+  "name_en": "Calvin Klein CK One",
+  "brand": "Calvin Klein",
+  "category": "fragrances",
+  "category_ar": "عطور",
+  "description": "عطر كلاسيكي للجنسين يتميز برائحته المنعشة والنظيفة. يعد عطراً متعدد الاستخدامات ومناسباً للاستخدام اليومي.",
+  "tags": [
+   "عطور",
+   "عطر رجالي",
+   "عطر نسائي",
+   "عطورات"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 35.5,
+  "old_price": null,
+  "rating": 4.4,
+  "stock": 29,
+  "image": "/static/img/products/6.webp"
+ },
+ {
+  "id": 7,
+  "name": "عطر Coco Noir من Chanel",
+  "name_en": "Chanel Coco Noir Eau De",
+  "brand": "Chanel",
+  "category": "fragrances",
+  "category_ar": "عطور",
+  "description": "عطر أنيق وساحر من شانيل بنفحات الجريب فروت والورد وخشب الصندل. يعد الخيار المثالي للأمسيات والمناسبات الخاصة.",
+  "tags": [
+   "عطور",
+   "شانيل",
+   "عطور فاخرة",
+   "سهرة"
+  ],
+  "audience": "نساء",
+  "occasions": [
+   "مناسبات",
+   "هدية"
+  ],
+  "price": 92.25,
+  "old_price": 110.5,
+  "rating": 4.3,
+  "stock": 58,
+  "image": "/static/img/products/7.webp"
+ },
+ {
+  "id": 8,
+  "name": "عطر J'adore من Dior",
+  "name_en": "Dior J'adore",
+  "brand": "Dior",
+  "category": "fragrances",
+  "category_ar": "عطور",
+  "description": "عطر فاخر بتركيبة زهرية تجمع بين الإيلنغ والورد والياسمين من ديور. يجسد هذا العطر الأنوثة المطلقة والرقي.",
+  "tags": [
+   "عطور",
+   "ديور",
+   "عطور نسائية",
+   "عطور فاخرة"
+  ],
+  "audience": "نساء",
+  "occasions": [
+   "هدية",
+   "مناسبات"
+  ],
+  "price": 63.75,
+  "old_price": 74.75,
+  "rating": 3.8,
+  "stock": 98,
+  "image": "/static/img/products/8.webp"
+ },
+ {
+  "id": 9,
+  "name": "عطر Dolce Shine من Dolce & Gabbana",
+  "name_en": "Dolce Shine Eau de",
+  "brand": "Dolce & Gabbana",
+  "category": "fragrances",
+  "category_ar": "عطور",
+  "description": "عطر حيوي ونابض بالحياة بنوتات المانجو والياسمين والأخشاب الشقراء من دولتشي آند غابانا. إنه عطر مبهج ومناسب للأجواء الشبابية.",
+  "tags": [
+   "عطور",
+   "دولتشي آند غابانا",
+   "عطور فواكه",
+   "عطور نسائية"
+  ],
+  "audience": "نساء",
+  "occasions": [
+   "يومي",
+   "هدية"
+  ],
+  "price": 49.5,
+  "old_price": null,
+  "rating": 4.0,
+  "stock": 4,
+  "image": "/static/img/products/9.webp"
+ },
+ {
+  "id": 10,
+  "name": "عطر Gucci Bloom من Gucci",
+  "name_en": "Gucci Bloom Eau de",
+  "brand": "Gucci",
+  "category": "fragrances",
+  "category_ar": "عطور",
+  "description": "عطر زهري جذاب ومأخوذ من نفحات مسك الروم والياسمين من غوتشي. يمنحك رائحة عصرية ورومانسية تدوم طويلاً.",
+  "tags": [
+   "عطور",
+   "غوتشي",
+   "عطور زهرية",
+   "عطور نسائية"
+  ],
+  "audience": "نساء",
+  "occasions": [
+   "هدية",
+   "مناسبات"
+  ],
+  "price": 56.75,
+  "old_price": 66.25,
+  "rating": 2.7,
+  "stock": 91,
+  "image": "/static/img/products/10.webp"
+ },
+ {
+  "id": 11,
+  "name": "سرير فاخر من Annibale Colombo",
+  "name_en": "Annibale Colombo Bed",
+  "brand": "Annibale Colombo",
+  "category": "furniture",
+  "category_ar": "أثاث",
+  "description": "إطار سرير فاخر وأنيق مصمم ومصنوع من مواد عالية الجودة لضمان الراحة والمظهر العصري لغرفة نومك. يجمع بين المتانة والفخامة في آنٍ واحد.",
+  "tags": [
+   "أثاث",
+   "سرير",
+   "غرف نوم",
+   "أثاث منزلي"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل"
+  ],
+  "price": 1347.0,
+  "old_price": 1473.25,
+  "rating": 4.8,
+  "stock": 88,
+  "image": "/static/img/products/11.webp"
+ },
+ {
+  "id": 12,
+  "name": "كنبة عصرية من Annibale Colombo",
+  "name_en": "Annibale Colombo Sofa",
+  "brand": "Annibale Colombo",
+  "category": "furniture",
+  "category_ar": "أثاث",
+  "description": "كنبة راقية ومريحة لغرفة المعيشة تتميز بتصميم استثنائي وتنجيد عالي الجودة. تضفي لمسة من الأناقة والرفاهية على ديكور منزلك.",
+  "tags": [
+   "أثاث",
+   "كنبة",
+   "غرفة المعيشة",
+   "أثاث منزلي"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل"
+  ],
+  "price": 1772.5,
+  "old_price": 2070.75,
+  "rating": 3.9,
+  "stock": 60,
+  "image": "/static/img/products/12.webp"
+ },
+ {
+  "id": 13,
+  "name": "طاولة سرير جانبية بخشب الكرز الإفريقي",
+  "name_en": "Bedside Table African Cherry",
+  "brand": "Furniture Co.",
+  "category": "furniture",
+  "category_ar": "أثاث",
+  "description": "طاولة جانبية عملية وأنيقة لغرفة النوم مصنوعة من خشب الكرز الإفريقي الفاخر. توفر مساحة تخزين مريحة وتضفي لمسة جمالية دافئة.",
+  "tags": [
+   "أثاث",
+   "طاولة جانبية",
+   "غرف نوم",
+   "كومودينو"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل"
+  ],
+  "price": 212.75,
+  "old_price": 263.0,
+  "rating": 2.9,
+  "stock": 64,
+  "image": "/static/img/products/13.webp"
+ },
+ {
+  "id": 14,
+  "name": "كرسي مكتب تنفيذي من Knoll Saarinen",
+  "name_en": "Knoll Saarinen Executive Conference Chair",
+  "brand": "Knoll",
+  "category": "furniture",
+  "category_ar": "أثاث",
+  "description": "كرسي مكتبي عصري ومريح بتصميم مبرمج لدعم الجسم، مثالي لمكاتب العمل وغرف الاجتماعات. يتميز بتصميم كلاسيكي لا يتقادم مع الزمن.",
+  "tags": [
+   "أثاث",
+   "كرسي مكتب",
+   "كراسي",
+   "مكتب"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "عمل"
+  ],
+  "price": 354.5,
+  "old_price": null,
+  "rating": 4.9,
+  "stock": 26,
+  "image": "/static/img/products/14.webp"
+ },
+ {
+  "id": 15,
+  "name": "حوض حمام خشبي مع مرآة من Bath Trends",
+  "name_en": "Wooden Bathroom Sink With Mirror",
+  "brand": "Bath Trends",
+  "category": "furniture",
+  "category_ar": "أثاث",
+  "description": "حوض حمام خشبي أنيق وفريد من نوعه يضفي طابعاً عصرياً على ديكور حمامك. يتضمن سطح حوض خشبي متين مع مرآة متناسقة.",
+  "tags": [
+   "أثاث",
+   "حمام",
+   "ديكور حمامات",
+   "أحواض"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل"
+  ],
+  "price": 567.25,
+  "old_price": 622.0,
+  "rating": 3.6,
+  "stock": 7,
+  "image": "/static/img/products/15.webp"
+ },
+ {
+  "id": 16,
+  "name": "تفاح طازج ومقرمش",
+  "name_en": "Apple",
+  "brand": "",
+  "category": "groceries",
+  "category_ar": "بقالة",
+  "description": "تفاح طازج ومقرمش مثالي لتناول وجبة خفيفة أو إضافته لمختلف الوصفات. احصل على طعم لذيذ ومنعش في كل قضمة.",
+  "tags": [
+   "تفاح",
+   "فواكه طازجة",
+   "تخسيس",
+   "وجبات خفيفة"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 1.5,
+  "old_price": 1.75,
+  "rating": 4.2,
+  "stock": 8,
+  "image": "/static/img/products/16.webp"
+ },
+ {
+  "id": 17,
+  "name": "ستيك لحم بقري",
+  "name_en": "Beef Steak",
+  "brand": "",
+  "category": "groceries",
+  "category_ar": "بقالة",
+  "description": "لحم بقري عالي الجودة رائع للشواء أو الطهي حسب درجة النضج المفضلة لديك. يتميز بطراوته وطعمه الغني.",
+  "tags": [
+   "لحم بقري",
+   "ستيك",
+   "لحوم طازجة",
+   "شواء"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 9.25,
+  "old_price": 10.25,
+  "rating": 4.5,
+  "stock": 86,
+  "image": "/static/img/products/17.webp"
+ },
+ {
+  "id": 18,
+  "name": "طعام القطط",
+  "name_en": "Cat Food",
+  "brand": "",
+  "category": "groceries",
+  "category_ar": "بقالة",
+  "description": "طعام قطط مغذي مصمم خصيصاً لتلبية الاحتياجات الغذائية لصديقك الأليف. يضمن صحة وحيوية قطتك.",
+  "tags": [
+   "طعام قطط",
+   "مستلزمات حيوانات",
+   "أكل قطط"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 6.25,
+  "old_price": 7.0,
+  "rating": 3.1,
+  "stock": 46,
+  "image": "/static/img/products/18.webp"
+ },
+ {
+  "id": 19,
+  "name": "دجاج طازج",
+  "name_en": "Chicken Meat",
+  "brand": "",
+  "category": "groceries",
+  "category_ar": "بقالة",
+  "description": "لحم دجاج طازج وطرٍ ومناسب لمختلف التحضيرات الشهية. مثالي لإعداد أشهى الأطباق اليومية.",
+  "tags": [
+   "دجاج",
+   "لحوم بيضاء",
+   "دجاج طازج"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 7.0,
+  "old_price": 8.0,
+  "rating": 3.2,
+  "stock": 97,
+  "image": "/static/img/products/19.webp"
+ },
+ {
+  "id": 20,
+  "name": "زيت طهي",
+  "name_en": "Cooking Oil",
+  "brand": "",
+  "category": "groceries",
+  "category_ar": "بقالة",
+  "description": "زيت طهي متعدد الاستخدامات ومناسب للقلي والتشويح وتطبيقات المطبخ المختلفة. خيار عملي لكل مطبخ.",
+  "tags": [
+   "زيت طهي",
+   "زيوت",
+   "مستلزمات المطبخ"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل",
+   "يومي"
+  ],
+  "price": 3.5,
+  "old_price": 3.75,
+  "rating": 4.8,
+  "stock": 10,
+  "image": "/static/img/products/20.webp"
+ },
+ {
+  "id": 21,
+  "name": "خيار طازج",
+  "name_en": "Cucumber",
+  "brand": "",
+  "category": "groceries",
+  "category_ar": "بقالة",
+  "description": "خيار مقرمش ومنعش وغني بالماء، مثالي للسلطات أو الوجبات الخفيفة. يضفي نكهة منعشة لوجبتك.",
+  "tags": [
+   "خيار",
+   "خضروات طازجة",
+   "سلطة"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 1.0,
+  "old_price": null,
+  "rating": 4.1,
+  "stock": 84,
+  "image": "/static/img/products/21.webp"
+ },
+ {
+  "id": 22,
+  "name": "طعام الكلاب",
+  "name_en": "Dog Food",
+  "brand": "",
+  "category": "groceries",
+  "category_ar": "بقالة",
+  "description": "طعام كلاب مصمم خصيصاً لتوفير العناصر الغذائية الأساسية لرفيقك الوفي. يضمن صحة جيدة لكلبك.",
+  "tags": [
+   "طعام كلاب",
+   "مستلزمات حيوانات",
+   "أكل كلاب"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 7.75,
+  "old_price": 8.75,
+  "rating": 4.5,
+  "stock": 71,
+  "image": "/static/img/products/22.webp"
+ },
+ {
+  "id": 23,
+  "name": "بيض طازج",
+  "name_en": "Eggs",
+  "brand": "",
+  "category": "groceries",
+  "category_ar": "بقالة",
+  "description": "بيض طازج ومتعدد الاستخدامات للخبز أو الطهي أو وجبة الإفطار. مصدر غني بالبروتين والطاقة.",
+  "tags": [
+   "بيض",
+   "منتجات طازجة",
+   "إفطار"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 2.0,
+  "old_price": 2.25,
+  "rating": 2.5,
+  "stock": 9,
+  "image": "/static/img/products/23.webp"
+ },
+ {
+  "id": 24,
+  "name": "فيليه سمك ستيك",
+  "name_en": "Fish Steak",
+  "brand": "",
+  "category": "groceries",
+  "category_ar": "بقالة",
+  "description": "ستيك سمك عالي الجودة مناسب للشواء أو الخبز أو القلي في المقلاة. طعم بحري لذيذ وغني بالفوائد.",
+  "tags": [
+   "سمك",
+   "مأكولات بحرية",
+   "فيليه سمك"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 10.75,
+  "old_price": null,
+  "rating": 3.8,
+  "stock": 74,
+  "image": "/static/img/products/24.webp"
+ },
+ {
+  "id": 25,
+  "name": "فلفل حلو أخضر",
+  "name_en": "Green Bell Pepper",
+  "brand": "",
+  "category": "groceries",
+  "category_ar": "بقالة",
+  "description": "فلفل أخضر طازج وحيوي، مثالي لإضافة اللون والنكهة لأطباقك المختلفة. يمنح أطباقك مذاقاً مميزاً.",
+  "tags": [
+   "فلفل أخضر",
+   "خضروات",
+   "فلفل حلو"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 1.0,
+  "old_price": null,
+  "rating": 3.2,
+  "stock": 33,
+  "image": "/static/img/products/25.webp"
+ },
+ {
+  "id": 26,
+  "name": "فلفل حار أخضر",
+  "name_en": "Green Chili Pepper",
+  "brand": "",
+  "category": "groceries",
+  "category_ar": "بقالة",
+  "description": "فلفل حار أخضر لاذع، مثالي لإضافة الحرارة والنكهة الحارة لوصفاتك المفضلة. عشاق الأكل الحار سيحبونه.",
+  "tags": [
+   "فلفل حار",
+   "بهارات",
+   "خضروات حارة"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 0.75,
+  "old_price": null,
+  "rating": 3.7,
+  "stock": 3,
+  "image": "/static/img/products/26.webp"
+ },
+ {
+  "id": 27,
+  "name": "مرطبان عسل",
+  "name_en": "Honey Jar",
+  "brand": "",
+  "category": "groceries",
+  "category_ar": "بقالة",
+  "description": "عسل نقي وطبيعي في مرطبان عملي، مثالي لتحلية المشروبات أو سكبها فوق الطعام. طعم طبيعي وصحي.",
+  "tags": [
+   "عسل طبيعي",
+   "محليات",
+   "عسل أصلي"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 5.0,
+  "old_price": 5.75,
+  "rating": 4.0,
+  "stock": 34,
+  "image": "/static/img/products/27.webp"
+ },
+ {
+  "id": 28,
+  "name": "بوظة آيس كريم",
+  "name_en": "Ice Cream",
+  "brand": "",
+  "category": "groceries",
+  "category_ar": "بقالة",
+  "description": "آيس كريم كريمي ولذيذ، متوفر بنكهات مختلفة لتحلية رائعة ومنعشة. خيار مثالي لأوقات المرح.",
+  "tags": [
+   "آيس كريم",
+   "بوظة",
+   "حلويات باردة"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 4.0,
+  "old_price": 4.5,
+  "rating": 3.4,
+  "stock": 27,
+  "image": "/static/img/products/28.webp"
+ },
+ {
+  "id": 29,
+  "name": "عصير فواكه",
+  "name_en": "Juice",
+  "brand": "",
+  "category": "groceries",
+  "category_ar": "بقالة",
+  "description": "عصير فواكه منعش، غني بالفيتامينات ورائع للحفاظ على ترطيب الجسم. خيار مثالي ومغذي طوال اليوم.",
+  "tags": [
+   "عصير",
+   "مشروبات",
+   "عصير طازج"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 2.75,
+  "old_price": 3.25,
+  "rating": 3.9,
+  "stock": 50,
+  "image": "/static/img/products/29.webp"
+ },
+ {
+  "id": 30,
+  "name": "كيوي غني بالفيتامينات",
+  "name_en": "Kiwi",
+  "brand": "",
+  "category": "groceries",
+  "category_ar": "بقالة",
+  "description": "كيوي غني بالعناصر الغذائية، مثالي لتناول وجبة خفيفة أو لإضافة لمسة استوائية لأطباقك. طعم منعش ومميز.",
+  "tags": [
+   "كيوي",
+   "فواكه استوائية",
+   "فيتامين سي"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 1.75,
+  "old_price": 2.0,
+  "rating": 4.9,
+  "stock": 99,
+  "image": "/static/img/products/30.webp"
+ },
+ {
+  "id": 31,
+  "name": "ليمون طازج",
+  "name_en": "Lemon",
+  "brand": "",
+  "category": "groceries",
+  "category_ar": "بقالة",
+  "description": "ليمون حامض ومنعش، مثالي للطبخ، الخبز، أو تحضير المشروبات المنعشة. يضيف نكهة مميزة لأطباقك اليومية.",
+  "tags": [
+   "ليمون",
+   "خضار وفواكه",
+   "حمضيات",
+   "طازج"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 0.5,
+  "old_price": 0.5,
+  "rating": 3.5,
+  "stock": 31,
+  "image": "/static/img/products/31.webp"
+ },
+ {
+  "id": 32,
+  "name": "حليب طازج",
+  "name_en": "Milk",
+  "brand": "",
+  "category": "groceries",
+  "category_ar": "بقالة",
+  "description": "حليب طازج ومغذي، يعتبر عنصراً أساسياً لمختلف الوصفات والاستهلاك اليومي. يوفر قيمة غذائية عالية لعائلتك.",
+  "tags": [
+   "حليب",
+   "منتجات ألبان",
+   "مشروبات",
+   "صحي"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 2.5,
+  "old_price": 3.0,
+  "rating": 2.6,
+  "stock": 27,
+  "image": "/static/img/products/32.webp"
+ },
+ {
+  "id": 33,
+  "name": "توت طازج",
+  "name_en": "Mulberry",
+  "brand": "",
+  "category": "groceries",
+  "category_ar": "بقالة",
+  "description": "توت حلو ومميز، مثالي لتناوله كوجبة خفيفة أو لإضافته إلى الحلويات والبوبات. يمنحك طعماً لذيذاً ومنعشاً.",
+  "tags": [
+   "توت",
+   "فواكه",
+   "حلويات",
+   "صحي"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 3.5,
+  "old_price": 4.0,
+  "rating": 5.0,
+  "stock": 99,
+  "image": "/static/img/products/33.webp"
+ },
+ {
+  "id": 34,
+  "name": "قهوة Nescafe",
+  "name_en": "Nescafe Coffee",
+  "brand": "",
+  "category": "groceries",
+  "category_ar": "بقالة",
+  "description": "قهوة عالية الجودة من نسكافيه، متوفرة بخلطات متنوعة لتحضير كوب غني ومرضي. تمنحك طاقة ونشاطاً طوال اليوم.",
+  "tags": [
+   "قهوة نسكافيه",
+   "مشروبات ساخنة",
+   "منبهات",
+   "قهوة"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي",
+   "عمل"
+  ],
+  "price": 5.75,
+  "old_price": null,
+  "rating": 4.8,
+  "stock": 57,
+  "image": "/static/img/products/34.webp"
+ },
+ {
+  "id": 35,
+  "name": "بطاطس طازجة",
+  "name_en": "Potatoes",
+  "brand": "",
+  "category": "groceries",
+  "category_ar": "بقالة",
+  "description": "بطاطس طازجة وعالية الجودة، ممتازة للشو، الهرس، أو كطبق جانبي شهي. تعتبر خياراً أساسياً في كل مطبخ.",
+  "tags": [
+   "بطاطس",
+   "خضروات",
+   "طبخ",
+   "طازج"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 1.5,
+  "old_price": null,
+  "rating": 4.8,
+  "stock": 13,
+  "image": "/static/img/products/35.webp"
+ },
+ {
+  "id": 36,
+  "name": "بروتين بودرة",
+  "name_en": "Protein Powder",
+  "brand": "",
+  "category": "groceries",
+  "category_ar": "بقالة",
+  "description": "بروتين بودرة غني بالعناصر الغذائية، مثالي لدعم نظامك الغذائي بالبروتينات الأساسية. يساعد في بناء العضلات وتعزيز اللياقة.",
+  "tags": [
+   "بروتين",
+   "مكملات غذائية",
+   "رياضة",
+   "صحي"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "رياضة",
+   "يومي"
+  ],
+  "price": 14.25,
+  "old_price": null,
+  "rating": 4.2,
+  "stock": 80,
+  "image": "/static/img/products/36.webp"
+ },
+ {
+  "id": 37,
+  "name": "بصل أحمر",
+  "name_en": "Red Onions",
+  "brand": "",
+  "category": "groceries",
+  "category_ar": "بقالة",
+  "description": "بصل أحمر طازج ذو نكهة غنية وعطرية، مثالي لإضافة عمق ومذاق رائع للأطباق المالحة. أساسي لتحضير ألذ الوجبات.",
+  "tags": [
+   "بصل أحمر",
+   "خضروات",
+   "طبخ",
+   "طازج"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 1.5,
+  "old_price": 1.75,
+  "rating": 4.2,
+  "stock": 82,
+  "image": "/static/img/products/37.webp"
+ },
+ {
+  "id": 38,
+  "name": "أرز عالي الجودة",
+  "name_en": "Rice",
+  "brand": "",
+  "category": "groceries",
+  "category_ar": "بقالة",
+  "description": "أرز عالي الجودة، يعتبر مكوناً أساسياً لمختلف المطابخ وقاعدة متعددة الاستخدامات للعديد من الأطباق. سهل الطبخ ولذيذ.",
+  "tags": [
+   "أرز",
+   "حبوب",
+   "مؤونة",
+   "طبخ"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 4.25,
+  "old_price": 4.75,
+  "rating": 3.2,
+  "stock": 59,
+  "image": "/static/img/products/38.webp"
+ },
+ {
+  "id": 39,
+  "name": "مشروبات غازية",
+  "name_en": "Soft Drinks",
+  "brand": "",
+  "category": "groceries",
+  "category_ar": "بقالة",
+  "description": "تشكيلة من المشروبات الغازية بنكهات متنوعة، مثالية للانتعاش وإطفاء العطش. تضفي أجواء من البهجة في كل الأوقات.",
+  "tags": [
+   "مشروبات غازية",
+   "مشروبات",
+   "عصائر",
+   "مرطبات"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "مناسبات",
+   "يومي"
+  ],
+  "price": 1.5,
+  "old_price": 1.75,
+  "rating": 4.8,
+  "stock": 53,
+  "image": "/static/img/products/39.webp"
+ },
+ {
+  "id": 40,
+  "name": "فراولة طازجة",
+  "name_en": "Strawberry",
+  "brand": "",
+  "category": "groceries",
+  "category_ar": "بقالة",
+  "description": "فراولة حلوة ولذيذة، رائعة لتناولها كوجبة خفيفة، أو في الحلويات، أو لتحضير العصائر المنعشة. غنية بالفيتامينات.",
+  "tags": [
+   "فراولة",
+   "فواكه",
+   "عصائر",
+   "طازج"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 2.75,
+  "old_price": null,
+  "rating": 3.1,
+  "stock": 46,
+  "image": "/static/img/products/40.webp"
+ },
+ {
+  "id": 41,
+  "name": "علبة محارم ورقية",
+  "name_en": "Tissue Paper Box",
+  "brand": "",
+  "category": "groceries",
+  "category_ar": "بقالة",
+  "description": "علبة محارم ورقية مريحة للاستخدام اليومي، توفر مناديل ناعمة وعالية الامتصاص. ضرورية لكل منزل ومكتب.",
+  "tags": [
+   "محارم",
+   "مناديل",
+   "تنظيف",
+   "مستلزمات منزلية"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل",
+   "عمل",
+   "يومي"
+  ],
+  "price": 1.75,
+  "old_price": 2.0,
+  "rating": 2.7,
+  "stock": 86,
+  "image": "/static/img/products/41.webp"
+ },
+ {
+  "id": 42,
+  "name": "مياه معدنية معبأة",
+  "name_en": "Water",
+  "brand": "",
+  "category": "groceries",
+  "category_ar": "بقالة",
+  "description": "مياه معبأة نقية ومنعشة، ضرورية للحفاظ على ترطيب الجسم طوال اليوم. جودة عالية ونقاء تام.",
+  "tags": [
+   "ماء",
+   "مياه معدنية",
+   "مشروبات",
+   "ترطيب"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "رياضة",
+   "سفر",
+   "يومي"
+  ],
+  "price": 0.75,
+  "old_price": 1.0,
+  "rating": 5.0,
+  "stock": 53,
+  "image": "/static/img/products/42.webp"
+ },
+ {
+  "id": 43,
+  "name": "أرجوحة ديكور منزلية",
+  "name_en": "Decoration Swing",
+  "brand": "",
+  "category": "home-decoration",
+  "category_ar": "ديكور المنزل",
+  "description": "تعتبر هذه الأرجوحة إضافة ساحرة لديكور منزلك بتفاصيلها المتقنة. تضيف لمسة من الأناقة والجاذبية لأي غرفة.",
+  "tags": [
+   "ديكور",
+   "أرجوحة",
+   "تزيين المنزل",
+   "أثاث منزلي"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل"
+  ],
+  "price": 42.5,
+  "old_price": 47.5,
+  "rating": 3.2,
+  "stock": 47,
+  "image": "/static/img/products/43.webp"
+ },
+ {
+  "id": 44,
+  "name": "إطار صور شجرة العائلة",
+  "name_en": "Family Tree Photo Frame",
+  "brand": "",
+  "category": "home-decoration",
+  "category_ar": "ديكور المنزل",
+  "description": "إطار صور شجرة العائلة هو طريقة أنيقة وعاطفية لعرض ذكريات عائلتك الغالية. يحتوي على فتحات متعددة للصور ليروي قصة أحبائك.",
+  "tags": [
+   "إطار صور",
+   "ديكور منزلي",
+   "عائلة",
+   "هدية"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "هدية",
+   "المنزل",
+   "مناسبات"
+  ],
+  "price": 21.25,
+  "old_price": 25.0,
+  "rating": 4.5,
+  "stock": 77,
+  "image": "/static/img/products/44.webp"
+ },
+ {
+  "id": 45,
+  "name": "نبتة زينة صناعية",
+  "name_en": "House Showpiece Plant",
+  "brand": "",
+  "category": "home-decoration",
+  "category_ar": "ديكور المنزل",
+  "description": "نبتة صناعية تضفي لمسة من الطبيعة على منزلك دون الحاجة لأي صيانة أو عناية مستمرة. تضيف لمسة خضراء وأنيقة لأي مساحة.",
+  "tags": [
+   "نباتات صناعية",
+   "ديكور",
+   "تنسيق حدائق",
+   "المنزل"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل"
+  ],
+  "price": 28.25,
+  "old_price": null,
+  "rating": 4.7,
+  "stock": 28,
+  "image": "/static/img/products/45.webp"
+ },
+ {
+  "id": 46,
+  "name": "مركن نباتات أنيق",
+  "name_en": "Plant Pot",
+  "brand": "",
+  "category": "home-decoration",
+  "category_ar": "ديكور المنزل",
+  "description": "مركن أنيق ومميز لنباتاتك المفضلة بتصميم عصري يناسب حديقتك الداخلية أو الخارجية. يضفي لمسة عصرية وجميلة على طريقة عرض النباتات في منزلك.",
+  "tags": [
+   "ديكور منزل",
+   "نباتات",
+   "أحواض زرع",
+   "ديكورات"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل"
+  ],
+  "price": 10.75,
+  "old_price": null,
+  "rating": 3.0,
+  "stock": 59,
+  "image": "/static/img/products/46.webp"
+ },
+ {
+  "id": 47,
+  "name": "مصباح طاوله عصري",
+  "name_en": "Table Lamp",
+  "brand": "",
+  "category": "home-decoration",
+  "category_ar": "ديكور المنزل",
+  "description": "مصباح طاولة عملي وديكوري يضفي إضاءة مميزة على مساحة معيشَتِك. يتميز بتصميم حديث يوفر إضاءة محيطية وعملية تعزز من جمال الجو العام.",
+  "tags": [
+   "إضاءة",
+   "مصباح",
+   "ديكور منزل",
+   "غرفة المعيشة"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل"
+  ],
+  "price": 35.5,
+  "old_price": null,
+  "rating": 3.5,
+  "stock": 9,
+  "image": "/static/img/products/47.webp"
+ },
+ {
+  "id": 48,
+  "name": "ملعقة خشبية من الخيزران",
+  "name_en": "Bamboo Spatula",
+  "brand": "",
+  "category": "kitchen-accessories",
+  "category_ar": "أدوات المطبخ",
+  "description": "ملعقة مطبخ متعددة الاستخدامات مصنوعة من الخيزران الصديق للبيئة. مثالية لقلب الأطباق وتحريكها وتقديم مختلف أنواع الأطعمة.",
+  "tags": [
+   "أدوات مطبخ",
+   "خيزران",
+   "أواني طهي",
+   "ملاعق"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل",
+   "يومي"
+  ],
+  "price": 5.75,
+  "old_price": null,
+  "rating": 3.3,
+  "stock": 37,
+  "image": "/static/img/products/48.webp"
+ },
+ {
+  "id": 49,
+  "name": "كوب ألومنيوم أسود",
+  "name_en": "Black Aluminium Cup",
+  "brand": "",
+  "category": "kitchen-accessories",
+  "category_ar": "أدوات المطبخ",
+  "description": "كوب أسود أنيق ومتين مناسب للمشروبات الساخنة والباردة على حد سواء. يضيف تصميمه الأسود الأنيق لمسة عصرية إلى مجموعة أدوات الشرب الخاصة بك.",
+  "tags": [
+   "أكواب",
+   "أدوات مطبخ",
+   "مشروبات",
+   "كوب أسود"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي",
+   "المنزل"
+  ],
+  "price": 4.25,
+  "old_price": 5.0,
+  "rating": 4.5,
+  "stock": 75,
+  "image": "/static/img/products/49.webp"
+ },
+ {
+  "id": 50,
+  "name": "خفاقة بيض سوداء",
+  "name_en": "Black Whisk",
+  "brand": "",
+  "category": "kitchen-accessories",
+  "category_ar": "أدوات المطبخ",
+  "description": "خفاقة سوداء ضرورية في كل مطبخ لخفق المكونات ودمجها بسهولة. تصميمها المريح والأنيق يجعلها أداة عملية وعصرية لطهيك اليومي.",
+  "tags": [
+   "أدوات مطبخ",
+   "خفاقة",
+   "خفق",
+   "مستلزمات مطبخ"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل",
+   "يومي"
+  ],
+  "price": 7.0,
+  "old_price": 7.75,
+  "rating": 3.9,
+  "stock": 73,
+  "image": "/static/img/products/50.webp"
+ },
+ {
+  "id": 51,
+  "name": "خلاط كهربائي مع علبة",
+  "name_en": "Boxed Blender",
+  "brand": "",
+  "category": "kitchen-accessories",
+  "category_ar": "أدوات المطبخ",
+  "description": "خلاط كهربائي قوي ومدمج مثالي لتحضير العصائر والميلك شيك بكل سهولة. يجعله تصميمه الملائم ووظائفه المتعددة جهازا أساسيا في مطبخك.",
+  "tags": [
+   "أجهزة مطبخ",
+   "خلاط",
+   "عصائر",
+   "أجهزة منزلية"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل",
+   "يومي"
+  ],
+  "price": 28.25,
+  "old_price": null,
+  "rating": 4.6,
+  "stock": 9,
+  "image": "/static/img/products/51.webp"
+ },
+ {
+  "id": 52,
+  "name": "مقلاة وك كربون ستيل",
+  "name_en": "Carbon Steel Wok",
+  "brand": "",
+  "category": "kitchen-accessories",
+  "category_ar": "أدوات المطبخ",
+  "description": "مقلاة وك متعددة الاستخدامات مناسبة للقلي السريع والتحمير العميق. يضمن هيكلها المتين توزيع الحرارة بالتساوي للحصول على وجبات لذيذة.",
+  "tags": [
+   "أواني طهي",
+   "مقلاة",
+   "وك",
+   "مطبخ"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل",
+   "يومي"
+  ],
+  "price": 21.25,
+  "old_price": null,
+  "rating": 4.0,
+  "stock": 40,
+  "image": "/static/img/products/52.webp"
+ },
+ {
+  "id": 53,
+  "name": "لوح تقطيع مطبخ",
+  "name_en": "Chopping Board",
+  "brand": "",
+  "category": "kitchen-accessories",
+  "category_ar": "أدوات المطبخ",
+  "description": "لوح تقطيع أساسي لتجهيز وإعداد الطعام بكل سهولة وأمان. مصنوع من مادة متينة توفر سطحاً صحياً وآناً للقطع والفرم.",
+  "tags": [
+   "ألواح تقطيع",
+   "أدوات مطبخ",
+   "تقطيع",
+   "مستلزمات الطبخ"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل",
+   "يومي"
+  ],
+  "price": 9.25,
+  "old_price": 10.0,
+  "rating": 3.7,
+  "stock": 14,
+  "image": "/static/img/products/53.webp"
+ },
+ {
+  "id": 54,
+  "name": "عصارة حمضيات صفراء",
+  "name_en": "Citrus Squeezer Yellow",
+  "brand": "",
+  "category": "kitchen-accessories",
+  "category_ar": "أدوات المطبخ",
+  "description": "عصارة حمضيات باللون الأصفر الزاهي لاستخراج العصير من الفواكه بكل سهولة. يضيف لونها المبهج لمسة حيوية إلى أدوات مطبخك.",
+  "tags": [
+   "عصارة",
+   "أدوات مطبخ",
+   "عصير ليمون",
+   "مطبخ"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل",
+   "يومي"
+  ],
+  "price": 6.25,
+  "old_price": 7.0,
+  "rating": 4.6,
+  "stock": 22,
+  "image": "/static/img/products/54.webp"
+ },
+ {
+  "id": 55,
+  "name": "قطاعة بيض مسلوق",
+  "name_en": "Egg Slicer",
+  "brand": "",
+  "category": "kitchen-accessories",
+  "category_ar": "أدوات المطبخ",
+  "description": "قطاعة عملية لتقطيع البيض المسلوق إلى شرائح متساوية بدقة. مثالية للسلطات والسندويشات وغيرها من الأطباق التي تتطلب بيضاً مقطعاً.",
+  "tags": [
+   "قطاعة بيض",
+   "أدوات مطبخ",
+   "سلطات",
+   "مستلزمات منزلية"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل",
+   "يومي"
+  ],
+  "price": 5.0,
+  "old_price": 5.75,
+  "rating": 3.1,
+  "stock": 40,
+  "image": "/static/img/products/55.webp"
+ },
+ {
+  "id": 56,
+  "name": "موقد كهربائي محمول",
+  "name_en": "Electric Stove",
+  "brand": "",
+  "category": "kitchen-accessories",
+  "category_ar": "أدوات المطبخ",
+  "description": "موقد كهربائي يوفر حلاً فعالاً وسريعاً للطهي في أي مكان. مثالي للمطابخ الصغيرة أو كسطح طهي إضافي لمختلف الاحتياجات.",
+  "tags": [
+   "موقد كهربائي",
+   "أجهزة مطبخ",
+   "طبخ",
+   "أجهزة منزلية"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل",
+   "يومي"
+  ],
+  "price": 35.5,
+  "old_price": 41.25,
+  "rating": 4.1,
+  "stock": 21,
+  "image": "/static/img/products/56.webp"
+ },
+ {
+  "id": 57,
+  "name": "مصفاة شبكية دقيقة",
+  "name_en": "Fine Mesh Strainer",
+  "brand": "",
+  "category": "kitchen-accessories",
+  "category_ar": "أدوات المطبخ",
+  "description": "مصفاة شبكية دقيقة ومتعددة الاستخدامات لتصفية السوائل ونخل المكونات الجافة. تضمن شبكتها الدقيقة تصفية فعالة لضمان نجاح الطهي والخبز.",
+  "tags": [
+   "مصفاة",
+   "أدوات مطبخ",
+   "تصفية",
+   "مطبخ"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل",
+   "يومي"
+  ],
+  "price": 7.0,
+  "old_price": null,
+  "rating": 3.0,
+  "stock": 85,
+  "image": "/static/img/products/57.webp"
+ },
+ {
+  "id": 58,
+  "name": "شوكة طعام كلاسيكية",
+  "name_en": "Fork",
+  "brand": "",
+  "category": "kitchen-accessories",
+  "category_ar": "أدوات المطبخ",
+  "description": "شوكة كلاسيكية مناسبة لمختلف وجبات الطعام وتقديم الأكل اليومي. تصميمها المتين والمريح يجعلها خياراً موثوقاً للاستخدام المتكرر.",
+  "tags": [
+   "شوك",
+   "أدوات مائدة",
+   "ملاعق وشوك",
+   "مطبخ"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل",
+   "يومي"
+  ],
+  "price": 2.75,
+  "old_price": 3.0,
+  "rating": 3.1,
+  "stock": 7,
+  "image": "/static/img/products/58.webp"
+ },
+ {
+  "id": 59,
+  "name": "كوب زجاجي شفاف",
+  "name_en": "Glass",
+  "brand": "",
+  "category": "kitchen-accessories",
+  "category_ar": "أدوات المطبخ",
+  "description": "كوب زجاجي متعدد الاستخدامات وأنيق يناسب تقديم مختلف المشروبات الباردة والساخنة. يتيح لك تصميمه الشفاف الاستمتاع بألوان ومظهر مشروباتك المفضلة.",
+  "tags": [
+   "أكواب زجاجية",
+   "أدوات شرب",
+   "كوب",
+   "مطبخ"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل",
+   "يومي"
+  ],
+  "price": 3.5,
+  "old_price": null,
+  "rating": 4.0,
+  "stock": 46,
+  "image": "/static/img/products/59.webp"
+ },
+ {
+  "id": 60,
+  "name": "مبشرة طعام سوداء",
+  "name_en": "Grater Black",
+  "brand": "",
+  "category": "kitchen-accessories",
+  "category_ar": "أدوات المطبخ",
+  "description": "مبشرة سوداء عملية لبشر الجبن والخضروات وغيرها بكل سهولة وسرعة. يجمع تصميمها الأنيق وشفراتها الحادة بين الكفاءة والسهولة في تحضير الطعام.",
+  "tags": [
+   "مبشرة",
+   "أدوات مطبخ",
+   "بشر جبن",
+   "مطبخ"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل",
+   "يومي"
+  ],
+  "price": 7.75,
+  "old_price": null,
+  "rating": 3.2,
+  "stock": 84,
+  "image": "/static/img/products/60.webp"
+ },
+ {
+  "id": 61,
+  "name": "خلاط يدوي",
+  "name_en": "Hand Blender",
+  "brand": "",
+  "category": "kitchen-accessories",
+  "category_ar": "أدوات المطبخ",
+  "description": "خلاط يدوي متعدد الاستخدامات للخلط والهرس وتجهيز مختلف الوصفات بسهولة. يتميز بتصميم مدمج ومحرك قوي ليكون أداة مريحة في مطبخك.",
+  "tags": [
+   "خلاط يدوي",
+   "أجهزة مطبخ",
+   "أدوات الطبخ",
+   "خلاط كهربائي"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل",
+   "يومي"
+  ],
+  "price": 24.75,
+  "old_price": 29.75,
+  "rating": 3.9,
+  "stock": 84,
+  "image": "/static/img/products/61.webp"
+ },
+ {
+  "id": 62,
+  "name": "قالب مكعبات الثلج",
+  "name_en": "Ice Cube Tray",
+  "brand": "",
+  "category": "kitchen-accessories",
+  "category_ar": "أدوات المطبخ",
+  "description": "قالب عملي لتحضير مكعبات الثلج بأشكال مختلفة وبكل سهولة. مثالي للحفاظ على برودة مشروباتك وإضافة لمسة ممتعة لها.",
+  "tags": [
+   "قالب ثلج",
+   "أدوات المطبخ",
+   "مستلزمات الثلاجة",
+   "ملحقات مشروبات"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل",
+   "يومي"
+  ],
+  "price": 4.25,
+  "old_price": null,
+  "rating": 4.7,
+  "stock": 13,
+  "image": "/static/img/products/62.webp"
+ },
+ {
+  "id": 63,
+  "name": "مصفاة مطبخ",
+  "name_en": "Kitchen Sieve",
+  "brand": "",
+  "category": "kitchen-accessories",
+  "category_ar": "أدوات المطبخ",
+  "description": "مصفاة متعددة الاستخدامات لنخل وتصفية المكونات الجافة والسائلة بدقة. يضمن لك تصميم الشبكة الناعمة نتائج سلسة في الطبخ والخبز.",
+  "tags": [
+   "مصفاة مطبخ",
+   "أدوات الطبخ",
+   "منخل",
+   "تصفية الطعام"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل",
+   "يومي"
+  ],
+  "price": 5.75,
+  "old_price": 7.0,
+  "rating": 3.1,
+  "stock": 68,
+  "image": "/static/img/products/63.webp"
+ },
+ {
+  "id": 64,
+  "name": "سكين مطبخ",
+  "name_en": "Knife",
+  "brand": "",
+  "category": "kitchen-accessories",
+  "category_ar": "أدوات المطبخ",
+  "description": "سكين أساسي للتقطيع والفرم وتجهيز الطعام بكفاءة عالية. يتميز بنسخة حادة ومقبض مريح ليكون خياراً موثوقاً في التحضيرات اليومية.",
+  "tags": [
+   "سكين مطبخ",
+   "أدوات التقطيع",
+   "سكاكين",
+   "أدوات الطبخ"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل",
+   "يومي"
+  ],
+  "price": 10.75,
+  "old_price": 13.25,
+  "rating": 3.3,
+  "stock": 7,
+  "image": "/static/img/products/64.webp"
+ },
+ {
+  "id": 65,
+  "name": "صندوق حفظ الطعام (لانش بوكس)",
+  "name_en": "Lunch Box",
+  "brand": "",
+  "category": "kitchen-accessories",
+  "category_ar": "أدوات المطبخ",
+  "description": "صندوق عملي ومحمول لحفظ وحمل وجباتك خارج المنزل بكل راحة. يحتوي على مقسّمات للأطعمة المختلفة ليكون مثالياً لتناول الطعام أثناء التنقل.",
+  "tags": [
+   "لانش بوكس",
+   "حفظ الطعام",
+   "علب وجبات",
+   "مستلزمات المدرسة"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "مدرسة",
+   "عمل",
+   "يومي"
+  ],
+  "price": 9.25,
+  "old_price": 10.25,
+  "rating": 4.9,
+  "stock": 94,
+  "image": "/static/img/products/65.webp"
+ },
+ {
+  "id": 66,
+  "name": "فرن ميكروويف",
+  "name_en": "Microwave Oven",
+  "brand": "",
+  "category": "kitchen-accessories",
+  "category_ar": "أدوات المطبخ",
+  "description": "ميكروويف متعدد الاستخدامات للطهي السريع وإعادة تسخين وإذابة الأطعمة بكفاءة. حجمه المدمج يجعله مناسباً لمختلف مساحات المطابخ.",
+  "tags": [
+   "ميكروويف",
+   "أجهزة مطبخ",
+   "تسخين الطعام",
+   "أجهزة منزلية"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل",
+   "يومي"
+  ],
+  "price": 63.75,
+  "old_price": 72.5,
+  "rating": 4.8,
+  "stock": 59,
+  "image": "/static/img/products/66.webp"
+ },
+ {
+  "id": 67,
+  "name": "حامل أكواب عمودي",
+  "name_en": "Mug Tree Stand",
+  "brand": "",
+  "category": "kitchen-accessories",
+  "category_ar": "أدوات المطبخ",
+  "description": "حامل أنيق وموفر للمساحة لتنظيم وترتيب أكوابك المفضلة. يحافظ على أكوابك في متناول يدك ومعروضة بشكل مرتب داخل المطبخ.",
+  "tags": [
+   "حامل أكواب",
+   "تنظيم المطبخ",
+   "منظم أكواب",
+   "ديكور المطبخ"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل",
+   "يومي"
+  ],
+  "price": 11.25,
+  "old_price": 12.5,
+  "rating": 2.6,
+  "stock": 88,
+  "image": "/static/img/products/67.webp"
+ },
+ {
+  "id": 68,
+  "name": "مقلاة غير لاصقة",
+  "name_en": "Pan",
+  "brand": "",
+  "category": "kitchen-accessories",
+  "category_ar": "أدوات المطبخ",
+  "description": "مقلاة أساسية ومتعددة الاستخدامات للقلي والتشويح وتحضير شتى الأطباق. تضمن لك الطبقة غير اللاصقة سهولة إزالة الطعام وسرعة التنظيف.",
+  "tags": [
+   "مقلاة",
+   "أواني الطبخ",
+   "قلاية",
+   "أدوات المطبخ"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل",
+   "يومي"
+  ],
+  "price": 17.75,
+  "old_price": null,
+  "rating": 2.8,
+  "stock": 90,
+  "image": "/static/img/products/68.webp"
+ },
+ {
+  "id": 69,
+  "name": "صحن تقديم",
+  "name_en": "Plate",
+  "brand": "",
+  "category": "kitchen-accessories",
+  "category_ar": "أدوات المطبخ",
+  "description": "طبق كلاسيكي وأساسي لتقديم الوجبات اليومية والمميزة بأناقة. يجعله تصميمه المتين والأنيق مناسباً للاستخدام اليومي أو المناسبات الخاصة.",
+  "tags": [
+   "صحن تقديم",
+   "أطباق طعام",
+   "سفرة الطعام",
+   "أدوات المائدة"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل",
+   "مناسبات",
+   "يومي"
+  ],
+  "price": 2.75,
+  "old_price": null,
+  "rating": 3.6,
+  "stock": 66,
+  "image": "/static/img/products/69.webp"
+ },
+ {
+  "id": 70,
+  "name": "ملقط مطبخ أحمر",
+  "name_en": "Red Tongs",
+  "brand": "",
+  "category": "kitchen-accessories",
+  "category_ar": "أدوات المطبخ",
+  "description": "ملقط مطبخ متعدد الاستخدامات ومناسب لمختلف مهام الطهي والتقديم. يضيف لونه الحيوي لمسة من الحيوية والبهجة إلى أدوات مطبخك.",
+  "tags": [
+   "ملقط مطبخ",
+   "أدوات الشواء",
+   "ملاقط طعام",
+   "أدوات الطبخ"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل",
+   "يومي"
+  ],
+  "price": 5.0,
+  "old_price": 5.75,
+  "rating": 4.4,
+  "stock": 82,
+  "image": "/static/img/products/70.webp"
+ },
+ {
+  "id": 71,
+  "name": "قدر فضي مع غطاء زجاجي",
+  "name_en": "Silver Pot With Glass Cap",
+  "brand": "",
+  "category": "kitchen-accessories",
+  "category_ar": "أدوات المطبخ",
+  "description": "قدر أنيق وعملي للغلي والطهي وتحضير أشهى الوجبات بكل إتقان. يتيح لك الغطاء الزجاجي مراقبة مراحل طهي الطعام بسهولة.",
+  "tags": [
+   "قدر طهي",
+   "أواني المطبخ",
+   "حلة طبخ",
+   "أدوات الطبخ"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل",
+   "يومي"
+  ],
+  "price": 28.25,
+  "old_price": null,
+  "rating": 3.2,
+  "stock": 40,
+  "image": "/static/img/products/71.webp"
+ },
+ {
+  "id": 72,
+  "name": "ملعقة تقليب مشقوقة",
+  "name_en": "Slotted Turner",
+  "brand": "",
+  "category": "kitchen-accessories",
+  "category_ar": "أدوات المطبخ",
+  "description": "أداة مطبخ مصممة خصيصاً لقلب الأطعمة وتصفيتها أثناء الطهي. يسمح تصميمها المشقوق بتصريف السوائل الزائدة، مما يجعلها مثالية للقلي والتشويح.",
+  "tags": [
+   "ملعقة تقليب",
+   "أدوات المطبخ",
+   "ملاس طهي",
+   "أدوات القلي"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل",
+   "يومي"
+  ],
+  "price": 6.25,
+  "old_price": 7.25,
+  "rating": 3.4,
+  "stock": 88,
+  "image": "/static/img/products/72.webp"
+ },
+ {
+  "id": 73,
+  "name": "رف تنظيم البهارات",
+  "name_en": "Spice Rack",
+  "brand": "",
+  "category": "kitchen-accessories",
+  "category_ar": "أدوات المطبخ",
+  "description": "منظم عملي لتخزين وترتيب البهارات والتوابل الخاصة بك في مكان واحد. يحافظ هذا الرف الأنيق على أساسيات مطبخك مرتبة وقريبة من متناول يدك.",
+  "tags": [
+   "رف بهارات",
+   "منظم توابل",
+   "تنظيم المطبخ",
+   "حفظ البهارات"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل",
+   "يومي"
+  ],
+  "price": 14.25,
+  "old_price": 16.25,
+  "rating": 4.9,
+  "stock": 79,
+  "image": "/static/img/products/73.webp"
+ },
+ {
+  "id": 74,
+  "name": "ملعقة مطبخ",
+  "name_en": "Spoon",
+  "brand": "",
+  "category": "kitchen-accessories",
+  "category_ar": "أدوات المطبخ",
+  "description": "ملعقة متعددة الاستخدامات للتحريك والتقديم وتذوق الأطعمة أثناء الطهي. تجعلها تصاميمها المريحة وبنيتها المتينة أداة أساسية في كل مطبخ.",
+  "tags": [
+   "ملعقة مطبخ",
+   "أدوات الطبخ",
+   "ملاعق تقديم",
+   "مستلزمات المطابخ"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل",
+   "يومي"
+  ],
+  "price": 3.5,
+  "old_price": null,
+  "rating": 4.0,
+  "stock": 59,
+  "image": "/static/img/products/74.webp"
+ },
+ {
+  "id": 75,
+  "name": "صينية تقديم",
+  "name_en": "Tray",
+  "brand": "",
+  "category": "kitchen-accessories",
+  "category_ar": "أدوات المطبخ",
+  "description": "صينية عملية وديكورية لتقديم الوجبات الخفيفة والمقبلات أو المشروبات. يجعلها تصميمها الأنيق إكسسواراً متعدد الاستخدامات عند استضافة الضيوف.",
+  "tags": [
+   "صينية تقديم",
+   "أدوات الضيافة",
+   "صواني ضيافة",
+   "مستلزمات الحفلات"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل",
+   "مناسبات",
+   "يومي"
+  ],
+  "price": 12.0,
+  "old_price": null,
+  "rating": 4.6,
+  "stock": 71,
+  "image": "/static/img/products/75.webp"
+ },
+ {
+  "id": 76,
+  "name": "شوبك خشب للمطبخ",
+  "name_en": "Wooden Rolling Pin",
+  "brand": "",
+  "category": "kitchen-accessories",
+  "category_ar": "أدوات المطبخ",
+  "description": "شوبك خشبي كلاسيكي لفرد العجين أثناء الخبز بكل سهولة. يتميز بسطح أملس ومقابض متينة لضمان الحصول على سمك متساوٍ.",
+  "tags": [
+   "أدوات مطبخ",
+   "خبز",
+   "عجين",
+   "شوبك"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل",
+   "يومي"
+  ],
+  "price": 8.5,
+  "old_price": 9.5,
+  "rating": 2.9,
+  "stock": 80,
+  "image": "/static/img/products/76.webp"
+ },
+ {
+  "id": 77,
+  "name": "قشارة خضار صفراء",
+  "name_en": "Yellow Peeler",
+  "brand": "",
+  "category": "kitchen-accessories",
+  "category_ar": "أدوات المطبخ",
+  "description": "قشارة عملية وسهلة الاستخدام لتقشير الفواكه والخضروات بكل سلاسة. يضيف لونها الأصفر المشرق لمسة مبهجة لأدوات مطبخك.",
+  "tags": [
+   "أدوات مطبخ",
+   "قشارة",
+   "تقشير",
+   "أدوات منزلية"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل",
+   "يومي"
+  ],
+  "price": 4.25,
+  "old_price": 4.75,
+  "rating": 4.2,
+  "stock": 35,
+  "image": "/static/img/products/77.webp"
+ },
+ {
+  "id": 78,
+  "name": "لابتوب Apple MacBook Pro 14 بوصة",
+  "name_en": "Apple MacBook Pro 14 Inch Space Grey",
+  "brand": "Apple",
+  "category": "laptops",
+  "category_ar": "لابتوبات",
+  "description": "جهاز MacBook Pro بقياس 14 بوصة بلون رمادي فضاء، يتميز بقوة أداء فائقة بفضل شريحة M1 Pro وشاشة Retina مذهلة.",
+  "tags": [
+   "لابتوب",
+   "ابل",
+   "ماك بوك",
+   "كمبيوتر"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "عمل",
+   "يومي"
+  ],
+  "price": 1418.0,
+  "old_price": null,
+  "rating": 3.6,
+  "stock": 24,
+  "image": "/static/img/products/78.webp"
+ },
+ {
+  "id": 79,
+  "name": "لابتوب Asus Zenbook Pro بشاشة مزدوجة",
+  "name_en": "Asus Zenbook Pro Dual Screen Laptop",
+  "brand": "Asus",
+  "category": "laptops",
+  "category_ar": "لابتوبات",
+  "description": "لابتوب Asus Zenbook Pro عالي الأداء مزود بشاشتين لتوفير إنتاجية ومرونة عالية للمحترفين والمبدعين.",
+  "tags": [
+   "لابتوب",
+   "اسوس",
+   "شاشة مزدوجة",
+   "كمبيوتر"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "عمل"
+  ],
+  "price": 1276.25,
+  "old_price": 1436.25,
+  "rating": 4.0,
+  "stock": 45,
+  "image": "/static/img/products/79.webp"
+ },
+ {
+  "id": 80,
+  "name": "لابتوب Huawei Matebook X Pro",
+  "name_en": "Huawei Matebook X Pro",
+  "brand": "Huawei",
+  "category": "laptops",
+  "category_ar": "لابتوبات",
+  "description": "لابتوب Huawei Matebook X Pro بتصميم نحيف وأنيق مع شاشة لمس عالية الدقة، ليمنحك تجربة ممتازة أثناء التنقل.",
+  "tags": [
+   "لابتوب",
+   "هواوي",
+   "كمبيوتر محمول",
+   "جهاز ذكي"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "عمل",
+   "سفر",
+   "يومي"
+  ],
+  "price": 992.5,
+  "old_price": 1095.25,
+  "rating": 5.0,
+  "stock": 75,
+  "image": "/static/img/products/80.webp"
+ },
+ {
+  "id": 81,
+  "name": "لابتوب Lenovo Yoga 920",
+  "name_en": "Lenovo Yoga 920",
+  "brand": "Lenovo",
+  "category": "laptops",
+  "category_ar": "لابتوبات",
+  "description": "لابتوب Lenovo Yoga 920 قابل للتحويل 360 درجة مفصلياً ليستخدم كحاسوب أو جهاز تابلت بكل مرونة وسهولة في الحمل.",
+  "tags": [
+   "لابتوب",
+   "لينوفو",
+   "لابتوب لمس",
+   "كمبيوتر"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "عمل",
+   "يومي"
+  ],
+  "price": 780.0,
+  "old_price": null,
+  "rating": 2.9,
+  "stock": 40,
+  "image": "/static/img/products/81.webp"
+ },
+ {
+  "id": 82,
+  "name": "لابتوب Dell XPS 13 9300 الجديد",
+  "name_en": "New DELL XPS 13 9300 Laptop",
+  "brand": "Dell",
+  "category": "laptops",
+  "category_ar": "لابتوبات",
+  "description": "لابتوب Dell XPS 13 9300 الجديد جهاز مدمج وقوي، يتميز بشاشة InfinityEdge شبه معدومة الحواف وأداء عالي لمختلف المهام.",
+  "tags": [
+   "لابتوب",
+   "ديل",
+   "كمبيوتر محمول",
+   "أجهزة"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "عمل",
+   "يومي"
+  ],
+  "price": 1063.5,
+  "old_price": 1207.0,
+  "rating": 2.7,
+  "stock": 74,
+  "image": "/static/img/products/82.webp"
+ },
+ {
+  "id": 83,
+  "name": "قميص كاروهات أزرق وأسود رجالي",
+  "name_en": "Blue & Black Check Shirt",
+  "brand": "Fashion Trends",
+  "category": "mens-shirts",
+  "category_ar": "قمصان رجالية",
+  "description": "قميص رجالي أنيق ومريح بنقشة كاروهات كلاسيكية. مصنوع من قماش عالي الجودة ومناسب للأوقات الكاجوال وشبه الرسمية.",
+  "tags": [
+   "ملابس رجالية",
+   "قميص",
+   "كاروهات",
+   "موضة"
+  ],
+  "audience": "رجال",
+  "occasions": [
+   "يومي",
+   "مناسبات"
+  ],
+  "price": 21.25,
+  "old_price": 25.0,
+  "rating": 3.6,
+  "stock": 38,
+  "image": "/static/img/products/83.webp"
+ },
+ {
+  "id": 84,
+  "name": "تيشيرت Gigabyte Aorus رجالي",
+  "name_en": "Gigabyte Aorus Men Tshirt",
+  "brand": "Gigabyte",
+  "category": "mens-shirts",
+  "category_ar": "قمصان رجالية",
+  "description": "تيشيرت Gigabyte Aorus شبابي وكاجوال لعشاق الألعاب الإلكترونية. مزود بشعار Aorus وتصميم أنيق يبرز أسلوب الجيمينغ لديك.",
+  "tags": [
+   "ملابس رجالية",
+   "تيشيرت",
+   "جيجابايت",
+   "جيمرز"
+  ],
+  "audience": "رجال",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 17.75,
+  "old_price": null,
+  "rating": 3.2,
+  "stock": 90,
+  "image": "/static/img/products/84.webp"
+ },
+ {
+  "id": 85,
+  "name": "قميص كاروهات رجالي",
+  "name_en": "Man Plaid Shirt",
+  "brand": "Classic Wear",
+  "category": "mens-shirts",
+  "category_ar": "قمصان رجالية",
+  "description": "قميص رجالي كاروهات بتصميم كلاسيكي ومتعدد الاستخدامات. يتميز بقصة مريحة وأسلوب كاجوال يجعله قطعة أساسية في خزانة ملابسك.",
+  "tags": [
+   "ملابس رجالية",
+   "قميص مربعات",
+   "كاجوال",
+   "موضة"
+  ],
+  "audience": "رجال",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 24.75,
+  "old_price": 30.75,
+  "rating": 3.5,
+  "stock": 82,
+  "image": "/static/img/products/85.webp"
+ },
+ {
+  "id": 86,
+  "name": "قميص رجالي بأكمام قصيرة",
+  "name_en": "Man Short Sleeve Shirt",
+  "brand": "Casual Comfort",
+  "category": "mens-shirts",
+  "category_ar": "قمصان رجالية",
+  "description": "قميص رجالي بأكمام قصيرة خفيف ومناسب للأيام الدافئة. بقصة مريحة تمنحك إطلالة عفوية وأنيقة في آنٍ واحد.",
+  "tags": [
+   "ملابس رجالية",
+   "قميص صيفي",
+   "أكمام قصيرة",
+   "كاجوال"
+  ],
+  "audience": "رجال",
+  "occasions": [
+   "يومي",
+   "سفر"
+  ],
+  "price": 14.25,
+  "old_price": null,
+  "rating": 2.9,
+  "stock": 2,
+  "image": "/static/img/products/86.webp"
+ },
+ {
+  "id": 87,
+  "name": "قميص كاروهات للرجال",
+  "name_en": "Men Check Shirt",
+  "brand": "Urban Chic",
+  "category": "mens-shirts",
+  "category_ar": "قمصان رجالية",
+  "description": "قميص رجالي كلاسيكي ومتنوع مزود بنقشة كاروهات أنيقة. يناسب مختلف المناسبات ويضيف لمسة مرتبة ومميزة لمظهرك.",
+  "tags": [
+   "ملابس رجالية",
+   "قميص كروي",
+   "موضة رجالية",
+   "كاجوال"
+  ],
+  "audience": "رجال",
+  "occasions": [
+   "يومي",
+   "عمل"
+  ],
+  "price": 19.75,
+  "old_price": 22.25,
+  "rating": 2.7,
+  "stock": 95,
+  "image": "/static/img/products/87.webp"
+ },
+ {
+  "id": 88,
+  "name": "حذاء Nike Air Jordan 1 أحمر وأسود",
+  "name_en": "Nike Air Jordan 1 Red And Black",
+  "brand": "Nike",
+  "category": "mens-shoes",
+  "category_ar": "أحذية رجالية",
+  "description": "حذاء Nike Air Jordan 1 باللونين الأحمر والأسود هو حذاء سنيكرز شهير لكرة السلة بتصميم أنيق وأداء عالٍ، يفضل عشاق الأحذية الرياضية والرياضيون.",
+  "tags": [
+   "حذاء رياضي",
+   "نايكي",
+   "جوردان",
+   "احذية"
+  ],
+  "audience": "رجال",
+  "occasions": [
+   "رياضة",
+   "يومي"
+  ],
+  "price": 106.25,
+  "old_price": null,
+  "rating": 4.8,
+  "stock": 7,
+  "image": "/static/img/products/88.webp"
+ },
+ {
+  "id": 89,
+  "name": "حذاء بيسبول Nike Cleats",
+  "name_en": "Nike Baseball Cleats",
+  "brand": "Nike",
+  "category": "mens-shoes",
+  "category_ar": "أحذية رجالية",
+  "description": "حذاء البيسبول من Nike مصمم ليمنحك أقصى قدر من الثبات والأداء على ملعب البيسبول. يوفر الدعم والاستقرار للاعبين أثناء المباريات والتدريبات.",
+  "tags": [
+   "حذاء رياضي",
+   "بيسبول",
+   "نايكي",
+   "أحذية رياضية"
+  ],
+  "audience": "رجال",
+  "occasions": [
+   "رياضة"
+  ],
+  "price": 56.75,
+  "old_price": 69.25,
+  "rating": 3.9,
+  "stock": 12,
+  "image": "/static/img/products/89.webp"
+ },
+ {
+  "id": 90,
+  "name": "حذاء Puma Future Rider",
+  "name_en": "Puma Future Rider Trainers",
+  "brand": "Puma",
+  "category": "mens-shoes",
+  "category_ar": "أحذية رجالية",
+  "description": "حذاء Puma Future Rider يجمع بين التصميم الكلاسيكي والراحة العصرية. مثالي للاستخدام اليومي ويمنحك خياراً أنيقاً ومريحاً لكل أوقاتك.",
+  "tags": [
+   "حذاء كاجوال",
+   "بوما",
+   "سنيكرز",
+   "احذية رجالية"
+  ],
+  "audience": "رجال",
+  "occasions": [
+   "يومي",
+   "رياضة"
+  ],
+  "price": 63.75,
+  "old_price": null,
+  "rating": 4.9,
+  "stock": 90,
+  "image": "/static/img/products/90.webp"
+ },
+ {
+  "id": 91,
+  "name": "حذاء رياضي Off White أحمر وأبيض",
+  "name_en": "Sports Sneakers Off White & Red",
+  "brand": "Off White",
+  "category": "mens-shoes",
+  "category_ar": "أحذية رجالية",
+  "description": "يجمع حذاء Off White الرياضي بين الأناقة والعملية ليكون خياراً عصرية لعشاق الرياضة. يضيف مزيج اللونين الأحمر والأبيض لمسة جريئة وحيوية.",
+  "tags": [
+   "حذاء رياضي",
+   "أحذية رجالية",
+   "Off White",
+   "رياضة"
+  ],
+  "audience": "رجال",
+  "occasions": [
+   "رياضة",
+   "يومي"
+  ],
+  "price": 85.0,
+  "old_price": null,
+  "rating": 4.8,
+  "stock": 17,
+  "image": "/static/img/products/91.webp"
+ },
+ {
+  "id": 92,
+  "name": "حذاء رياضي Off White أحمر وأبيض كاجوال",
+  "name_en": "Sports Sneakers Off White Red",
+  "brand": "Off White",
+  "category": "mens-shoes",
+  "category_ar": "أحذية رجالية",
+  "description": "تصميم آخر من أحذية Off White الرياضية يمنحك مظهراً مميزاً وفريداً. توفر هذه السنيكرز الأناقة والراحة المناسبة للإطلالات الكاجوال اليومية.",
+  "tags": [
+   "حذاء كاجوال",
+   "أحذية Off White",
+   "حذاء مريح",
+   "رياضي"
+  ],
+  "audience": "رجال",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 78.0,
+  "old_price": null,
+  "rating": 4.7,
+  "stock": 62,
+  "image": "/static/img/products/92.webp"
+ },
+ {
+  "id": 93,
+  "name": "ساعة يد جلد بني Fashion Timepieces",
+  "name_en": "Brown Leather Belt Watch",
+  "brand": "Fashion Timepieces",
+  "category": "mens-watches",
+  "category_ar": "ساعات رجالية",
+  "description": "ساعة يد أنيقة بتصميم كلاسيكي ومميز من Fashion Timepieces. تأتي بحزام من الجلد الطبيعي وميناء أنيق لتضيف لمسة من الفخامة لمظهرك.",
+  "tags": [
+   "ساعات رجالية",
+   "ساعة جلد",
+   "إكسسوارات رجالية",
+   "ساعات"
+  ],
+  "audience": "رجال",
+  "occasions": [
+   "هدية",
+   "عمل",
+   "مناسبات"
+  ],
+  "price": 63.75,
+  "old_price": null,
+  "rating": 4.2,
+  "stock": 32,
+  "image": "/static/img/products/93.webp"
+ },
+ {
+  "id": 94,
+  "name": "ساعة Longines Master Collection الفاخرة",
+  "name_en": "Longines Master Collection",
+  "brand": "Longines",
+  "category": "mens-watches",
+  "category_ar": "ساعات رجالية",
+  "description": "ساعة Longines فاخرة وراقية تُعرف بدقتها العالية وحرفيتها العالية. بفضل تصميمها الخالد، تُعد رمزاً للفخامة والرقي.",
+  "tags": [
+   "ساعات فاخرة",
+   "Longines",
+   "ساعات رجالية",
+   "هدية فاخرة"
+  ],
+  "audience": "رجال",
+  "occasions": [
+   "هدية",
+   "عمل",
+   "مناسبات"
+  ],
+  "price": 1063.5,
+  "old_price": 1285.0,
+  "rating": 3.9,
+  "stock": 100,
+  "image": "/static/img/products/94.webp"
+ },
+ {
+  "id": 95,
+  "name": "ساعة Rolex Cellini Date بميناء أسود",
+  "name_en": "Rolex Cellini Date Black Dial",
+  "brand": "Rolex",
+  "category": "mens-watches",
+  "category_ar": "ساعات رجالية",
+  "description": "ساعة Rolex كلاسيكية ومرموقة تتميز بميناء أسود وعرض للتاريخ. تعكس هذه الساعة الفخامة وتُعد امتداداً لتاريخ Rolex العريق.",
+  "tags": [
+   "رولكس",
+   "ساعات فاخرة",
+   "Rolex",
+   "ساعات رجالية"
+  ],
+  "audience": "رجال",
+  "occasions": [
+   "هدية",
+   "عمل",
+   "مناسبات"
+  ],
+  "price": 6381.0,
+  "old_price": 7002.75,
+  "rating": 5.0,
+  "stock": 40,
+  "image": "/static/img/products/95.webp"
+ },
+ {
+  "id": 96,
+  "name": "ساعة Rolex Cellini Moonphase",
+  "name_en": "Rolex Cellini Moonphase",
+  "brand": "Rolex",
+  "category": "mens-watches",
+  "category_ar": "ساعات رجالية",
+  "description": "ساعة Rolex Cellini Moonphase هي تحفة فنية في صناعة الساعات تضم خاصية أطوار القمر وتصميماً رائعاً. تعكس التزام Rolex بالدقة والأناقة.",
+  "tags": [
+   "رولكس",
+   "ساعات فاخرة",
+   "Rolex",
+   "ساعات"
+  ],
+  "audience": "رجال",
+  "occasions": [
+   "هدية",
+   "مناسبات"
+  ],
+  "price": 9217.0,
+  "old_price": 11174.75,
+  "rating": 2.6,
+  "stock": 36,
+  "image": "/static/img/products/96.webp"
+ },
+ {
+  "id": 97,
+  "name": "ساعة Rolex Datejust الشهيرة",
+  "name_en": "Rolex Datejust",
+  "brand": "Rolex",
+  "category": "mens-watches",
+  "category_ar": "ساعات رجالية",
+  "description": "ساعة Rolex Datejust هي ساعة أيقونية متعددة الاستخدامات مع نافذة لتاريخ اليوم. تشتهر بتصميمها الخالد واعتماديتها العالية كرمز للتفوق.",
+  "tags": [
+   "رولكس",
+   "ساعات فاخرة",
+   "Rolex",
+   "ساعات رجالية"
+  ],
+  "audience": "رجال",
+  "occasions": [
+   "عمل",
+   "مناسبات"
+  ],
+  "price": 7799.0,
+  "old_price": null,
+  "rating": 3.7,
+  "stock": 86,
+  "image": "/static/img/products/97.webp"
+ },
+ {
+  "id": 98,
+  "name": "ساعة الغوص Rolex Submariner",
+  "name_en": "Rolex Submariner Watch",
+  "brand": "Rolex",
+  "category": "mens-watches",
+  "category_ar": "ساعات رجالية",
+  "description": "ساعة Rolex Submariner هي ساعة غوص أسطورية ذات تاريخ عريق في عالم الساعات. تشتهر بمتانتها ومقاومتها للماء لتكون رمزاً للمغامرة والاستكشاف.",
+  "tags": [
+   "رولكس",
+   "ساعة غوص",
+   "Rolex",
+   "ساعات فاخرة"
+  ],
+  "audience": "رجال",
+  "occasions": [
+   "رياضة",
+   "سفر"
+  ],
+  "price": 9926.0,
+  "old_price": null,
+  "rating": 2.7,
+  "stock": 55,
+  "image": "/static/img/products/98.webp"
+ },
+ {
+  "id": 99,
+  "name": "مكبر صوت ذكي Amazon Echo Plus",
+  "name_en": "Amazon Echo Plus",
+  "brand": "Amazon",
+  "category": "mobile-accessories",
+  "category_ar": "إكسسوارات الموبايل",
+  "description": "جهاز Amazon Echo Plus هو مكبر صوت ذكي مزود بنظام التحكم الصوتي Alexa المدمج. يقدم جودة صوت فائقة ويعمل كمركز للتحكم في الأجهزة المنزلية الذكية.",
+  "tags": [
+   "أمازون إيكو",
+   "منزل ذكي",
+   "سماعات ذكية",
+   "تقنية"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل"
+  ],
+  "price": 71.0,
+  "old_price": 80.75,
+  "rating": 5.0,
+  "stock": 61,
+  "image": "/static/img/products/99.webp"
+ },
+ {
+  "id": 100,
+  "name": "سماعات Apple Airpods اللاسلكية",
+  "name_en": "Apple Airpods",
+  "brand": "Apple",
+  "category": "mobile-accessories",
+  "category_ar": "إكسسوارات الموبايل",
+  "description": "تقدم سماعات Apple AirPods تجربة صوتية لاسلكية سلسة وعالية الجودة. مع الاقتران السهل ودعم Siri، فهي مثالية للاستخدام أثناء التنقل.",
+  "tags": [
+   "سماعات أبل",
+   "سماعات لاسلكية",
+   "إلكترونيات",
+   "أبل"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "سفر",
+   "يومي"
+  ],
+  "price": 92.25,
+  "old_price": 109.25,
+  "rating": 4.2,
+  "stock": 67,
+  "image": "/static/img/products/100.webp"
+ },
+ {
+  "id": 101,
+  "name": "سماعات رأس Apple AirPods Max فضي",
+  "name_en": "Apple AirPods Max Silver",
+  "brand": "Apple",
+  "category": "mobile-accessories",
+  "category_ar": "إكسسوارات الموبايل",
+  "description": "سماعات Apple AirPods Max الفضية هي سماعات فوق الأذن فاخرة مع صوت عالي الدقة وإلغاء نشط للضوضاء. استمتع بتجربة صوت غامرة وأنيقة.",
+  "tags": [
+   "سماعات أبل",
+   "AirPods Max",
+   "سماعات رأس",
+   "إلكترونيات"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "سفر",
+   "يومي"
+  ],
+  "price": 390.0,
+  "old_price": 451.75,
+  "rating": 3.5,
+  "stock": 59,
+  "image": "/static/img/products/101.webp"
+ },
+ {
+  "id": 102,
+  "name": "شاحن لاسلكي Apple Airpower",
+  "name_en": "Apple Airpower Wireless Charger",
+  "brand": "Apple",
+  "category": "mobile-accessories",
+  "category_ar": "إكسسوارات الموبايل",
+  "description": "يوفر شاحن Apple AirPower اللاسلكي طريقة مريحة لشحن أجهزتك المتوافقة من أبل لاسلكياً. كل ما عليك فعله هو وضع أجهزتك على قاعدة الشحن لعملية شحن سهلة.",
+  "tags": [
+   "شاحن أبل",
+   "شاحن لاسلكي",
+   "إكسسوارات أبل",
+   "تقنية"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل",
+   "عمل"
+  ],
+  "price": 56.75,
+  "old_price": null,
+  "rating": 3.7,
+  "stock": 1,
+  "image": "/static/img/products/102.webp"
+ },
+ {
+  "id": 103,
+  "name": "مكبر صوت ذكي Apple HomePod Mini رمادي",
+  "name_en": "Apple HomePod Mini Cosmic Grey",
+  "brand": "Apple",
+  "category": "mobile-accessories",
+  "category_ar": "إكسسوارات الموبايل",
+  "description": "مكبر الصوت الذكي Apple HomePod Mini باللون الرمادي يقدم صوتاً رائعاً ويتكامل بسلاسة مع نظام أبل لتجربة منزل ذكي متكاملة.",
+  "tags": [
+   "أبل هوم بود",
+   "منزل ذكي",
+   "سماعات ذكية",
+   "أبل"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل"
+  ],
+  "price": 71.0,
+  "old_price": 86.75,
+  "rating": 4.6,
+  "stock": 27,
+  "image": "/static/img/products/103.webp"
+ },
+ {
+  "id": 104,
+  "name": "شاحن آيفون الأصلي من Apple",
+  "name_en": "Apple iPhone Charger",
+  "brand": "Apple",
+  "category": "mobile-accessories",
+  "category_ar": "إكسسوارات الموبايل",
+  "description": "شاحن Apple iPhone هو شاحن عالي الجودة مصمم لشحن هاتفك الأيفون بسرعة وكفاءة عالية. احرص على بقاء جهازك مشحوناً وجاهزاً للاستخدام دائماً.",
+  "tags": [
+   "شاحن آيفون",
+   "إكسسوارات أبل",
+   "شاحن أبل",
+   "إلكترونيات"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "سفر",
+   "عمل",
+   "يومي"
+  ],
+  "price": 14.25,
+  "old_price": 17.5,
+  "rating": 4.2,
+  "stock": 31,
+  "image": "/static/img/products/104.webp"
+ },
+ {
+  "id": 105,
+  "name": "بطارية شحن مغناطيسية Apple MagSafe",
+  "name_en": "Apple MagSafe Battery Pack",
+  "brand": "Apple",
+  "category": "mobile-accessories",
+  "category_ar": "إكسسوارات الموبايل",
+  "description": "تعتبر بطارية Apple MagSafe طريقة محمولة ومريحة لإضافة طاقة إضافية لهاتفك الأייفون المتوافق. قم بتثبيتها مغناطيسياً لضمان اتصال آمن وثابت أثناء الشحن.",
+  "tags": [
+   "باور بانك أبل",
+   "MagSafe",
+   "شاحن محمول",
+   "إكسسوارات آيفون"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "سفر",
+   "يومي"
+  ],
+  "price": 71.0,
+  "old_price": 85.75,
+  "rating": 3.6,
+  "stock": 1,
+  "image": "/static/img/products/105.webp"
+ },
+ {
+  "id": 106,
+  "name": "ساعة Apple Watch Series 4 ذهبي",
+  "name_en": "Apple Watch Series 4 Gold",
+  "brand": "Apple",
+  "category": "mobile-accessories",
+  "category_ar": "إكسسوارات الموبايل",
+  "description": "ساعة ذكية أنيقة ومتقدمة تضم ميزات قياس معدل نبضات القلب وتتبع اللياقة البدنية مع شاشة ريتينا رائعة. توفر تجربة استخدام ذكية ومتطورة لمتابعة صحتك اليومية.",
+  "tags": [
+   "ساعة ذكية",
+   "ابل",
+   "اكسسوارات موبايل",
+   "تتبع اللياقة"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "رياضة",
+   "يومي"
+  ],
+  "price": 248.25,
+  "old_price": 282.25,
+  "rating": 2.7,
+  "stock": 33,
+  "image": "/static/img/products/106.webp"
+ },
+ {
+  "id": 107,
+  "name": "سماعات لاسلكية Beats Flex",
+  "name_en": "Beats Flex Wireless Earphones",
+  "brand": "Beats",
+  "category": "mobile-accessories",
+  "category_ar": "إكسسوارات الموبايل",
+  "description": "سماعات لاسلكية توفر تجربة صوتية مريحة ومتعددة الاستخدامات مع بطارية تدوم حتى 12 ساعة. تتميز بسماعات أذن مغناطيسية تجعلها مثالية للاستخدام اليومي.",
+  "tags": [
+   "سماعات بيتس",
+   "سماعات بلوتوث",
+   "اكسسوارات موبايل",
+   "صوتيات"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي",
+   "رياضة"
+  ],
+  "price": 35.5,
+  "old_price": null,
+  "rating": 4.2,
+  "stock": 50,
+  "image": "/static/img/products/107.webp"
+ },
+ {
+  "id": 108,
+  "name": "كفر سيليكون مع MagSafe لأجهزة iPhone 12 لون توتي",
+  "name_en": "iPhone 12 Silicone Case with MagSafe Plum",
+  "brand": "Apple",
+  "category": "mobile-accessories",
+  "category_ar": "إكسسوارات الموبايل",
+  "description": "جراب سيليكون أنيق وواقي مصمم خصيصاً لجهاز آيفون 12 بلون توتي جذاب. يدعم تقنية MagSafe لسهولة تثبيت الإكسسوارات وشحن لاسلكي مريح.",
+  "tags": [
+   "كفر ايفون",
+   "ابل",
+   "اكسسوارات موبايل",
+   "حماية الهاتف"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 21.25,
+  "old_price": 24.75,
+  "rating": 3.6,
+  "stock": 69,
+  "image": "/static/img/products/108.webp"
+ },
+ {
+  "id": 109,
+  "name": "حامل أحادي الكاميرا Monopod من TechGear",
+  "name_en": "Monopod",
+  "brand": "TechGear",
+  "category": "mobile-accessories",
+  "category_ar": "إكسسوارات الموبايل",
+  "description": "إكسسوار تصوير متعدد الاستخدامات يوفر ثباتاً وسهولة في التقاط الصور ومقاطع الفيديو. مثالي لالتقاط السيلفي والصور الجماعية بكل احترافية.",
+  "tags": [
+   "حامل كاميرا",
+   "تصوير",
+   "مستلزمات كاميرات",
+   "سيلفي"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "سفر"
+  ],
+  "price": 14.25,
+  "old_price": 15.5,
+  "rating": 4.4,
+  "stock": 48,
+  "image": "/static/img/products/109.webp"
+ },
+ {
+  "id": 110,
+  "name": "إضاءة سيلفي للموبايل من GadgetMaster",
+  "name_en": "Selfie Lamp with iPhone",
+  "brand": "GadgetMaster",
+  "category": "mobile-accessories",
+  "category_ar": "إكسسوارات الموبايل",
+  "description": "إضاءة LED محمولة وقابلة للتعديل مصممة لتحسين جودة صور السيلفي ومكالمات الفيديو. قم بتثبيتها على هاتفك للحصول على إضاءة مثالية في كل الأوقات.",
+  "tags": [
+   "اضاءة سيلفي",
+   "فلاش موبايل",
+   "اكسسوارات تصوير",
+   "مستلزمات هاتف"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 10.75,
+  "old_price": 13.25,
+  "rating": 3.5,
+  "stock": 58,
+  "image": "/static/img/products/110.webp"
+ },
+ {
+  "id": 111,
+  "name": "عصا سيلفي مونوبود من SnapTech",
+  "name_en": "Selfie Stick Monopod",
+  "brand": "SnapTech",
+  "category": "mobile-accessories",
+  "category_ar": "إكسسوارات الموبايل",
+  "description": "جهاز قابل للتمدد والطي لالتقاط أفضل الصور السيلفي والجماعية بكل سهولة. متوافق مع الهواتف الذكية والكاميرات المختلفة لتصوير ممتع.",
+  "tags": [
+   "عصا سيلفي",
+   "حامل هاتف",
+   "اكسسوارات تصوير",
+   "سفر"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "سفر"
+  ],
+  "price": 9.25,
+  "old_price": 11.5,
+  "rating": 3.9,
+  "stock": 11,
+  "image": "/static/img/products/111.webp"
+ },
+ {
+  "id": 112,
+  "name": "قاعدة كاميرا استوديو تلفزيوني من ProVision",
+  "name_en": "TV Studio Camera Pedestal",
+  "brand": "ProVision",
+  "category": "mobile-accessories",
+  "category_ar": "إكسسوارات الموبايل",
+  "description": "نظام دعم كاميرات احترافي يضمن حركات سلسة ودقيقة للكاميرا داخل الاستوديو. مثالي لعمليات البث التلفزيوني والإنتاج الإعلامي المتقدم.",
+  "tags": [
+   "قاعدة كاميرا",
+   "معدات استوديو",
+   "تصوير احترافي",
+   "اكسسوارات كاميرات"
+  ],
+  "audience": "الجميع",
+  "occasions": [],
+  "price": 354.5,
+  "old_price": 386.75,
+  "rating": 2.8,
+  "stock": 15,
+  "image": "/static/img/products/112.webp"
+ },
+ {
+  "id": 118,
+  "name": "صابون يدين سوبر ليفز من Attitude",
+  "name_en": "Attitude Super Leaves Hand Soap",
+  "brand": "Attitude",
+  "category": "skin-care",
+  "category_ar": "العناية بالبشرة",
+  "description": "صابون يدين طبيعي ومغذي غني بخلاصة الأوراق الطبيعية للعناية الفائقة. ينظف اليدين ويرطبهما ليتركهما بملمس ناعم ومنعش.",
+  "tags": [
+   "صابون يدين",
+   "عناية شخصية",
+   "منتجات طبيعية",
+   "غسوليد"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل",
+   "يومي"
+  ],
+  "price": 6.25,
+  "old_price": 7.75,
+  "rating": 3.2,
+  "stock": 94,
+  "image": "/static/img/products/118.webp"
+ },
+ {
+  "id": 119,
+  "name": "غسول جسم بترطيب فائقة بزبدة الشيا من Olay",
+  "name_en": "Olay Ultra Moisture Shea Butter Body Wash",
+  "brand": "Olay",
+  "category": "skin-care",
+  "category_ar": "العناية بالبشرة",
+  "description": "غسول جسم فاخر يرطب ويغذي بشرتك بقوة زبدة الشيا المرطبة. استمتع برغوة غنية وبشرة ناعمة كالحرير بعد كل استحمام.",
+  "tags": [
+   "غسول جسم",
+   "اولاي",
+   "عناية بالبشرة",
+   "ترطيب"
+  ],
+  "audience": "نساء",
+  "occasions": [
+   "يومي",
+   "المنزل"
+  ],
+  "price": 9.25,
+  "old_price": 11.0,
+  "rating": 4.5,
+  "stock": 34,
+  "image": "/static/img/products/119.webp"
+ },
+ {
+  "id": 120,
+  "name": "لوشن الجسم والوجه للرجال من Vaseline",
+  "name_en": "Vaseline Men Body and Face Lotion",
+  "brand": "Vaseline",
+  "category": "skin-care",
+  "category_ar": "العناية بالبشرة",
+  "description": "مرطب مصمم خصيصاً ليناسب بشرة الرجال ويمنحها ترطيباً طويل الأمد. يُمتص بسرعة ليساعد في الحفاظ على صحة البشرة وحمايتها من الجفاف.",
+  "tags": [
+   "مرطب للرجال",
+   "فازلين",
+   "عناية رجالية",
+   "لوشن وجه وجسم"
+  ],
+  "audience": "رجال",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 7.0,
+  "old_price": 8.0,
+  "rating": 3.2,
+  "stock": 95,
+  "image": "/static/img/products/120.webp"
+ },
+ {
+  "id": 121,
+  "name": "هاتف iPhone 5s من Apple",
+  "name_en": "iPhone 5s",
+  "brand": "Apple",
+  "category": "smartphones",
+  "category_ar": "هواتف ذكية",
+  "description": "هاتف ذكي كلاسيكي يتميز بتصميمه المدمج وحجمه العملي. يقدم أداء موثوقاً للمهام الأساسية وسهولة في الاستخدام.",
+  "tags": [
+   "آيفون قديم",
+   "ابل",
+   "هواتف ذكية",
+   "ايفون 5 اس"
+  ],
+  "audience": "الجميع",
+  "occasions": [],
+  "price": 141.75,
+  "old_price": 162.75,
+  "rating": 2.8,
+  "stock": 25,
+  "image": "/static/img/products/121.webp"
+ },
+ {
+  "id": 122,
+  "name": "هاتف iPhone 6 من Apple",
+  "name_en": "iPhone 6",
+  "brand": "Apple",
+  "category": "smartphones",
+  "category_ar": "هواتف ذكية",
+  "description": "هاتف ذكي بتصميم أنيق وشاشة أكبر مع أداء محسن وتجربة استخدام سلسة. يُعد خياراً عملياً لمن يبحث عن هاتف ذكي بمواصفات جيدة.",
+  "tags": [
+   "آيفون 6",
+   "ابل",
+   "هواتف ذكية",
+   "موبايلات"
+  ],
+  "audience": "الجميع",
+  "occasions": [],
+  "price": 212.75,
+  "old_price": null,
+  "rating": 3.4,
+  "stock": 60,
+  "image": "/static/img/products/122.webp"
+ },
+ {
+  "id": 123,
+  "name": "هاتف iPhone 13 Pro من Apple",
+  "name_en": "iPhone 13 Pro",
+  "brand": "Apple",
+  "category": "smartphones",
+  "category_ar": "هواتف ذكية",
+  "description": "هاتف ذكي متطور يضم نظام كاميرات احترافي وشريحة أداء عالية السرعة مع شاشة مذهلة. يوفر ميزات متقدمة للمستخدمين الباحثين عن أعلى تقنيات التكنولوجيا.",
+  "tags": [
+   "ايفون 13 برو",
+   "ابل",
+   "هواتف ذكية",
+   "موبايل"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 780.0,
+  "old_price": 860.75,
+  "rating": 4.1,
+  "stock": 56,
+  "image": "/static/img/products/123.webp"
+ },
+ {
+  "id": 124,
+  "name": "هاتف iPhone X من Apple",
+  "name_en": "iPhone X",
+  "brand": "Apple",
+  "category": "smartphones",
+  "category_ar": "هواتف ذكية",
+  "description": "هاتف ذكي رائد يتميز بشاشة OLED كاملة وتقنية التعرف على الوجه Face ID مع أداء قوي. يمثل نقطة تحول بارزة في تصميم الابتكارات لدى آبل.",
+  "tags": [
+   "ايفون اكس",
+   "ابل",
+   "هواتف ذكية",
+   "موبايلات"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 638.0,
+  "old_price": 793.5,
+  "rating": 2.5,
+  "stock": 37,
+  "image": "/static/img/products/124.webp"
+ },
+ {
+  "id": 125,
+  "name": "هاتف Oppo A57",
+  "name_en": "Oppo A57",
+  "brand": "Oppo",
+  "category": "smartphones",
+  "category_ar": "هواتف ذكية",
+  "description": "هاتف ذكي فئة متوسطة يجمع بين التصميم الأنيق والميزات العملية. يتيح توازناً مثالياً بين الأداء والسعر المناسب ليكون خياراً مفضلاً للكثيرين.",
+  "tags": [
+   "اوبو",
+   "موبايل اوبو",
+   "هواتف ذكية",
+   "اقتصادية"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 177.25,
+  "old_price": null,
+  "rating": 3.9,
+  "stock": 19,
+  "image": "/static/img/products/125.webp"
+ },
+ {
+  "id": 126,
+  "name": "هاتف Oppo F19 Pro Plus",
+  "name_en": "Oppo F19 Pro Plus",
+  "brand": "Oppo",
+  "category": "smartphones",
+  "category_ar": "هواتف ذكية",
+  "description": "يأتي هاتف أوبو إف 19 برو بلس مع تركيز كبير على قدرات الكاميرا المتقدمة. يقدم أداء قوياً لتجربة استخدامه بمستوى ممتاز.",
+  "tags": [
+   "هواتف ذكية",
+   "موبايل",
+   "اوبو",
+   "Oppo"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 283.5,
+  "old_price": 348.5,
+  "rating": 3.5,
+  "stock": 78,
+  "image": "/static/img/products/126.webp"
+ },
+ {
+  "id": 127,
+  "name": "هاتف Oppo K1",
+  "name_en": "Oppo K1",
+  "brand": "Oppo",
+  "category": "smartphones",
+  "category_ar": "هواتف ذكية",
+  "description": "تتميز سلسلة أوبو كي 1 بتصميمها الأنيق وأدائها الموثوق الذي يلبي احتياجات المستخدمين المتنوعة. يجمع الهاتف بين المظهر الجذاب والمميزات العملية.",
+  "tags": [
+   "هواتف ذكية",
+   "اوبو",
+   "موبايل",
+   "Oppo"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 212.75,
+  "old_price": 260.25,
+  "rating": 4.2,
+  "stock": 55,
+  "image": "/static/img/products/127.webp"
+ },
+ {
+  "id": 128,
+  "name": "هاتف Realme C35",
+  "name_en": "Realme C35",
+  "brand": "Realme",
+  "category": "smartphones",
+  "category_ar": "هواتف ذكية",
+  "description": "يعتبر هاتف ريلمي سي 35 خياراً اقتصادياً يركز على تقديم الميزات الأساسية للاستخدام اليومي. يوفر أداء موثوقاً وتجربة استخدام سهلة.",
+  "tags": [
+   "هواتف اقتصادية",
+   "ريلمي",
+   "موبايل",
+   "Realme"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 106.25,
+  "old_price": 125.5,
+  "rating": 4.2,
+  "stock": 48,
+  "image": "/static/img/products/128.webp"
+ },
+ {
+  "id": 129,
+  "name": "هاتف Realme X",
+  "name_en": "Realme X",
+  "brand": "Realme",
+  "category": "smartphones",
+  "category_ar": "هواتف ذكية",
+  "description": "هاتف ريلمي إكس هو هاتف متوسط الفئة معروف بتصميمه الانسيابي وشاشته المبهرة. يتيح توازناً ممتازاً بين الأداء وقدرات التصوير.",
+  "tags": [
+   "هواتف ذكية",
+   "ريلمي",
+   "موبايل",
+   "Realme"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 212.75,
+  "old_price": null,
+  "rating": 3.7,
+  "stock": 12,
+  "image": "/static/img/products/129.webp"
+ },
+ {
+  "id": 130,
+  "name": "هاتف Realme XT",
+  "name_en": "Realme XT",
+  "brand": "Realme",
+  "category": "smartphones",
+  "category_ar": "هواتف ذكية",
+  "description": "يأتي هاتف ريلمي إكس تي مزوداً بمستشعرات كاميرا متطورة لالتقاط صور وفيديوهات عالية الجودة. إنه جهاز مثالي لعشاق التصوير الفوتوغرافي.",
+  "tags": [
+   "كاميرا موبايل",
+   "ريلمي",
+   "هواتف ذكية",
+   "Realme"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 248.25,
+  "old_price": 280.5,
+  "rating": 4.6,
+  "stock": 80,
+  "image": "/static/img/products/130.webp"
+ },
+ {
+  "id": 131,
+  "name": "هاتف Samsung Galaxy S7",
+  "name_en": "Samsung Galaxy S7",
+  "brand": "Samsung",
+  "category": "smartphones",
+  "category_ar": "هواتف ذكية",
+  "description": "سامسونج جالاكسي إس 7 هو هاتف رائد يتميز بتصميم أنيق وميزات متقدمة. يحتوي على شاشة عالية الدقة وكاميرا قوية وأداء قوي.",
+  "tags": [
+   "سامسونج",
+   "جالاكسي",
+   "هواتف ذكية",
+   "Samsung"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 212.75,
+  "old_price": 264.5,
+  "rating": 3.3,
+  "stock": 67,
+  "image": "/static/img/products/131.webp"
+ },
+ {
+  "id": 132,
+  "name": "هاتف Samsung Galaxy S8",
+  "name_en": "Samsung Galaxy S8",
+  "brand": "Samsung",
+  "category": "smartphones",
+  "category_ar": "هواتف ذكية",
+  "description": "سامسونج جالاكسي إس 8 هو هاتف مميز بشاشة إنفينيتي التي تقدم تجربة بصرية مذهلة. يتميز بقدرات كاميرا متطورة وتكنولوجيا حديثة.",
+  "tags": [
+   "سامسونج",
+   "جالاكسي",
+   "موبايل",
+   "Samsung"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 354.5,
+  "old_price": 440.0,
+  "rating": 4.4,
+  "stock": 0,
+  "image": "/static/img/products/132.webp"
+ },
+ {
+  "id": 133,
+  "name": "هاتف Samsung Galaxy S10",
+  "name_en": "Samsung Galaxy S10",
+  "brand": "Samsung",
+  "category": "smartphones",
+  "category_ar": "هواتف ذكية",
+  "description": "سامسونج جالاكسي إس 10 هو جهاز رائد بشاشة أموليد ديناميكية ونظام كاميرا متعدد الاستخدامات. يمثل الابتكار والتميز في تكنولوجيا الهواتف.",
+  "tags": [
+   "سامسونج",
+   "جالاكسي",
+   "هواتف ذكية",
+   "Samsung"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 496.25,
+  "old_price": null,
+  "rating": 3.1,
+  "stock": 19,
+  "image": "/static/img/products/133.webp"
+ },
+ {
+  "id": 134,
+  "name": "هاتف Vivo S1",
+  "name_en": "Vivo S1",
+  "brand": "Vivo",
+  "category": "smartphones",
+  "category_ar": "هواتف ذكية",
+  "description": "فيفو إس 1 هو هاتف أنيق من الفئة المتوسطة يجمع بين التصميم الجذاب والأداء العملي. يتميز بشاشة نابضة بالحياة ونظام كاميرا موثوق.",
+  "tags": [
+   "فيفو",
+   "هواتف ذكية",
+   "موبايل",
+   "Vivo"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 177.25,
+  "old_price": 197.25,
+  "rating": 3.5,
+  "stock": 50,
+  "image": "/static/img/products/134.webp"
+ },
+ {
+  "id": 135,
+  "name": "هاتف Vivo V9",
+  "name_en": "Vivo V9",
+  "brand": "Vivo",
+  "category": "smartphones",
+  "category_ar": "هواتف ذكية",
+  "description": "يشتهر هاتف فيفو في 9 بتصميمه النحيف والتركيز على التقاط صور سيلفي عالية الجودة. يتميز بشاشة ذات نوتش وتصميم عصري متطور.",
+  "tags": [
+   "فيفو",
+   "سيلفي",
+   "هواتف ذكية",
+   "Vivo"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 212.75,
+  "old_price": 258.5,
+  "rating": 3.6,
+  "stock": 82,
+  "image": "/static/img/products/135.webp"
+ },
+ {
+  "id": 136,
+  "name": "هاتف Vivo X21",
+  "name_en": "Vivo X21",
+  "brand": "Vivo",
+  "category": "smartphones",
+  "category_ar": "هواتف ذكية",
+  "description": "فيفو إكس 21 هو هاتف راقٍ يركز على التقنيات المتطورة مثل مستشعر البصمة المدمج في الشاشة. يحتوي على شاشة عالية الوضوح وقدرات تصوير متقدمة.",
+  "tags": [
+   "فيفو",
+   "هواتف ذكية",
+   "موبايل",
+   "Vivo"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 354.5,
+  "old_price": 429.25,
+  "rating": 4.3,
+  "stock": 7,
+  "image": "/static/img/products/136.webp"
+ },
+ {
+  "id": 137,
+  "name": "كرة قدم أمريكية",
+  "name_en": "American Football",
+  "brand": "",
+  "category": "sports-accessories",
+  "category_ar": "مستلزمات رياضية",
+  "description": "كرة القدم الأمريكية الكلاسيكية مصممة لعمليات الرمي والتقاط الكرة بكل سهولة. تعتبر قطعة أساسية ومهمة لممارسة هذه الرياضة.",
+  "tags": [
+   "كرة قدم أمريكية",
+   "رياضة",
+   "معدات رياضية"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "رياضة"
+  ],
+  "price": 14.25,
+  "old_price": null,
+  "rating": 4.9,
+  "stock": 53,
+  "image": "/static/img/products/137.webp"
+ },
+ {
+  "id": 138,
+  "name": "كرة بيسبول",
+  "name_en": "Baseball Ball",
+  "brand": "",
+  "category": "sports-accessories",
+  "category_ar": "مستلزمات رياضية",
+  "description": "كرة بيسبول قياسية مغطاة بطبقة جلدية متينة لتحمل الاستخدام المكثف. مصممة خصيصاً للرمي والضرب والدفاع في مباريات البيسبول.",
+  "tags": [
+   "بيسبول",
+   "كرة بيسبول",
+   "رياضة"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "رياضة"
+  ],
+  "price": 6.25,
+  "old_price": null,
+  "rating": 2.6,
+  "stock": 100,
+  "image": "/static/img/products/138.webp"
+ },
+ {
+  "id": 139,
+  "name": "قفاز بيسبول",
+  "name_en": "Baseball Glove",
+  "brand": "",
+  "category": "sports-accessories",
+  "category_ar": "مستلزمات رياضية",
+  "description": "قفاز بيسبول واقٍ يرتديه اللاعبون للمساعدة في التقاط وامساك الكرة أثناء اللعب. يوفر الراحة والتحكم التام للاعب طوال المباراة.",
+  "tags": [
+   "قفاز بيسبول",
+   "معدات بيسبول",
+   "رياضة"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "رياضة"
+  ],
+  "price": 17.75,
+  "old_price": null,
+  "rating": 4.0,
+  "stock": 22,
+  "image": "/static/img/products/139.webp"
+ },
+ {
+  "id": 140,
+  "name": "كرة سلة",
+  "name_en": "Basketball",
+  "brand": "",
+  "category": "sports-accessories",
+  "category_ar": "مستلزمات رياضية",
+  "description": "كرة سلة قياسية مصممة خصيصاً للتحكم والمراوغة والتسويق في مختلف المباريات. تناسب اللعب في الملاعب الداخلية والخارجية بكفاءة عالية.",
+  "tags": [
+   "كرة سلة",
+   "معدات رياضية",
+   "رياضة"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "رياضة"
+  ],
+  "price": 10.75,
+  "old_price": null,
+  "rating": 4.7,
+  "stock": 75,
+  "image": "/static/img/products/140.webp"
+ },
+ {
+  "id": 141,
+  "name": "حلقة سلة",
+  "name_en": "Basketball Rim",
+  "brand": "",
+  "category": "sports-accessories",
+  "category_ar": "مستلزمات رياضية",
+  "description": "حلقة سلة متينة مع شبكة جاهزة التركيب للوحة السلة. توفر هدفاً مثالياً للتسديد وإحراز النقاط في مباريات كرة السلة.",
+  "tags": [
+   "كرة سلة",
+   "سلة",
+   "رياضة",
+   "معدات رياضية"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "رياضة"
+  ],
+  "price": 28.25,
+  "old_price": null,
+  "rating": 4.6,
+  "stock": 43,
+  "image": "/static/img/products/141.webp"
+ },
+ {
+  "id": 142,
+  "name": "كرة كريكت",
+  "name_en": "Cricket Ball",
+  "brand": "",
+  "category": "sports-accessories",
+  "category_ar": "مستلزمات رياضية",
+  "description": "كرة كريكت جلدية صلبة ومصممة خصيصاً لمباريات الكريكت الرسمية. تساهم صلابتها وخطوط خياطتها في دقة وسرعة اللعب.",
+  "tags": [
+   "كريكت",
+   "كرة كريكت",
+   "رياضة"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "رياضة"
+  ],
+  "price": 9.25,
+  "old_price": 10.0,
+  "rating": 3.5,
+  "stock": 30,
+  "image": "/static/img/products/142.webp"
+ },
+ {
+  "id": 143,
+  "name": "مضرب كريكت",
+  "name_en": "Cricket Bat",
+  "brand": "",
+  "category": "sports-accessories",
+  "category_ar": "مستلزمات رياضية",
+  "description": "مضرب كريكت خشبي أساسي يستخدمه اللاعبون لضرب الكرة بكل قوة. يتوفر بتصميمات وأحجام مختلفة لتناسب جميع اللاعبين.",
+  "tags": [
+   "كريكت",
+   "مضرب كريكت",
+   "رياضة"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "رياضة"
+  ],
+  "price": 21.25,
+  "old_price": null,
+  "rating": 3.2,
+  "stock": 98,
+  "image": "/static/img/products/143.webp"
+ },
+ {
+  "id": 144,
+  "name": "خوذة كريكت",
+  "name_en": "Cricket Helmet",
+  "brand": "",
+  "category": "sports-accessories",
+  "category_ar": "مستلزمات رياضية",
+  "description": "خوذة حماية أساسية للاعبي الكريكت وخصوصاً الضاربين وحراس الرمي. توفر حماية فائقة ضد الرميات السريعة والاصطدامات.",
+  "tags": [
+   "كريكت",
+   "خوذة",
+   "حماية",
+   "رياضة"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "رياضة"
+  ],
+  "price": 32.0,
+  "old_price": 35.5,
+  "rating": 4.7,
+  "stock": 10,
+  "image": "/static/img/products/144.webp"
+ },
+ {
+  "id": 145,
+  "name": "قاعدة ويكيت كريكت",
+  "name_en": "Cricket Wicket",
+  "brand": "",
+  "category": "sports-accessories",
+  "category_ar": "مستلزمات رياضية",
+  "description": "مجموعة ويكيت للكريكت تتكون من ثلاث خشبات قطعتين علويتين لتكوين الهدف المطلوب. يسعى اللاعبون لحمايتها أثناء تسجيل النقاط.",
+  "tags": [
+   "كريكت",
+   "ويكيت",
+   "رياضة"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "رياضة"
+  ],
+  "price": 21.25,
+  "old_price": 25.5,
+  "rating": 4.7,
+  "stock": 25,
+  "image": "/static/img/products/145.webp"
+ },
+ {
+  "id": 146,
+  "name": "كرة ريشة تنس الريشة",
+  "name_en": "Feather Shuttlecock",
+  "brand": "",
+  "category": "sports-accessories",
+  "category_ar": "مستلزمات رياضية",
+  "description": "كرة ريشة طبيعية مصممة خصيصاً لريشة الطائرة لضمان لعب سريع ومستقر. توفر الدقة والثبات العالي أثناء المباريات.",
+  "tags": [
+   "ريشة طائرة",
+   "تنس الريشة",
+   "رياضة"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "رياضة"
+  ],
+  "price": 4.25,
+  "old_price": null,
+  "rating": 2.9,
+  "stock": 95,
+  "image": "/static/img/products/146.webp"
+ },
+ {
+  "id": 147,
+  "name": "كرة قدم",
+  "name_en": "Football",
+  "brand": "",
+  "category": "sports-accessories",
+  "category_ar": "مستلزمات رياضية",
+  "description": "كرة قدم قياسية عالية الجودة مصممة للركل والتمرير المتقن في المباريات. تعتبر الخيار الأمثل للعب على مختلف الملاعب.",
+  "tags": [
+   "كرة قدم",
+   "طابة",
+   "رياضة"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "رياضة"
+  ],
+  "price": 12.75,
+  "old_price": null,
+  "rating": 3.3,
+  "stock": 96,
+  "image": "/static/img/products/147.webp"
+ },
+ {
+  "id": 148,
+  "name": "كرة غولف",
+  "name_en": "Golf Ball",
+  "brand": "",
+  "category": "sports-accessories",
+  "category_ar": "مستلزمات رياضية",
+  "description": "كرة غولف صغيرة ذات سطح منقور لتحسين الديناميكية الهوائية وزيادة مسافة الضرب. توفر أداءً ممتازاً عند ضربها بمضرب الغولف.",
+  "tags": [
+   "غولف",
+   "كرة غولف",
+   "رياضة"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "رياضة"
+  ],
+  "price": 7.0,
+  "old_price": 8.5,
+  "rating": 4.3,
+  "stock": 84,
+  "image": "/static/img/products/148.webp"
+ },
+ {
+  "id": 149,
+  "name": "عصا غولف آيرون",
+  "name_en": "Iron Golf",
+  "brand": "",
+  "category": "sports-accessories",
+  "category_ar": "مستلزمات رياضية",
+  "description": "عصا غولف معدنية صلبة ومخصصة لمختلف ضربات التسديد والتقريب. تعد أداة أساسية لتنفيذ تقنيات الغولف بدقة عالية.",
+  "tags": [
+   "غولف",
+   "عصا غولف",
+   "رياضة"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "رياضة"
+  ],
+  "price": 35.5,
+  "old_price": null,
+  "rating": 4.4,
+  "stock": 90,
+  "image": "/static/img/products/149.webp"
+ },
+ {
+  "id": 150,
+  "name": "مضرب بيسبول معدني Fashion Shades",
+  "name_en": "Metal Baseball Bat",
+  "brand": "",
+  "category": "sports-accessories",
+  "category_ar": "مستلزمات رياضية",
+  "description": "مضرب بيسبول متين وخفيف الوزن مصنوع من سبائك معدنية صلبة. يستخدم بكثرة في مباريات البيسبول وجلسات التدريب.",
+  "tags": [
+   "بيسبول",
+   "مضرب بيسبول",
+   "رياضة"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "رياضة"
+  ],
+  "price": 21.25,
+  "old_price": 26.5,
+  "rating": 4.7,
+  "stock": 16,
+  "image": "/static/img/products/150.webp"
+ },
+ {
+  "id": 151,
+  "name": "كرة تنس",
+  "name_en": "Tennis Ball",
+  "brand": "",
+  "category": "sports-accessories",
+  "category_ar": "مستلزمات رياضية",
+  "description": "كرة تنس قياسية مرنة مصممة خصيصاً للارتداد والضرب بالمضارب أثناء التدريب والمباريات. تمنحك أداءً موثوقاً على الملعب.",
+  "tags": [
+   "تنس",
+   "كرة تنس",
+   "رياضة"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "رياضة"
+  ],
+  "price": 5.0,
+  "old_price": 5.75,
+  "rating": 4.1,
+  "stock": 28,
+  "image": "/static/img/products/151.webp"
+ },
+ {
+  "id": 152,
+  "name": "مضرب تنس",
+  "name_en": "Tennis Racket",
+  "brand": "",
+  "category": "sports-accessories",
+  "category_ar": "مستلزمات رياضية",
+  "description": "مضرب تنس أساسي يضم إطاراً مشدوداً بخيوط ومقبض مريح للتحكم بالكرة. يتيح للاعبين ضرب الكرة بقوة ودقة.",
+  "tags": [
+   "تنس",
+   "مضرب تنس",
+   "رياضة"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "رياضة"
+  ],
+  "price": 35.5,
+  "old_price": 44.25,
+  "rating": 4.0,
+  "stock": 6,
+  "image": "/static/img/products/152.webp"
+ },
+ {
+  "id": 153,
+  "name": "كرة طائرة",
+  "name_en": "Volleyball",
+  "brand": "",
+  "category": "sports-accessories",
+  "category_ar": "مستلزمات رياضية",
+  "description": "كرة طائرة قياسية مصممة خصيصاً للتمرير والإرسال والضرب الساحق فوق الشبكة. مثالية للمباريات الحماسية والتدريبات.",
+  "tags": [
+   "كرة طائرة",
+   "طائرة",
+   "رياضة"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "رياضة"
+  ],
+  "price": 8.5,
+  "old_price": 9.75,
+  "rating": 3.8,
+  "stock": 0,
+  "image": "/static/img/products/153.webp"
+ },
+ {
+  "id": 154,
+  "name": "نظارة شمسية سوداء Fashion Shades",
+  "name_en": "Black Sun Glasses",
+  "brand": "Fashion Shades",
+  "category": "sunglasses",
+  "category_ar": "نظارات شمسية",
+  "description": "نظارة شمسية سوداء بتصميم كلاسيكي أنيق يضم إطاراً أسود وعدسات ملونة. توفر حماية كاملة من الأشعة فوق البنفسجية ومظهرًا جذاباً.",
+  "tags": [
+   "نظارات",
+   "نظارات شمسية",
+   "أكسسوارات"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي",
+   "سفر"
+  ],
+  "price": 21.25,
+  "old_price": null,
+  "rating": 4.4,
+  "stock": 60,
+  "image": "/static/img/products/154.webp"
+ },
+ {
+  "id": 155,
+  "name": "نظارة شمسية كلاسيكية Fashion Shades",
+  "name_en": "Classic Sun Glasses",
+  "brand": "Fashion Shades",
+  "category": "sunglasses",
+  "category_ar": "نظارات شمسية",
+  "description": "نظارة شمسية بتصميم خالد وإطار محايد مع عدسات توفر الحماية من الشمس. تتميز بتصميمها المتعدد الاستخدامات والمناسب لمختلف الأوقات.",
+  "tags": [
+   "نظارات",
+   "نظارات شمسية",
+   "أكسسوارات"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي",
+   "سفر"
+  ],
+  "price": 17.75,
+  "old_price": null,
+  "rating": 3.9,
+  "stock": 1,
+  "image": "/static/img/products/155.webp"
+ },
+ {
+  "id": 156,
+  "name": "نظارة شمسية Fashion Shades أخضر في أسود",
+  "name_en": "Green and Black Glasses",
+  "brand": "Fashion Shades",
+  "category": "sunglasses",
+  "category_ar": "نظارات شمسية",
+  "description": "تجمع هذه النظارة بين اللونين الأخضر والأسود لإضفاء لمسة حيوية وعصرية على إطلالتك. تتميز بتصميم جذاب يجمع بين الأناقة والجاذبية.",
+  "tags": [
+   "نظارات شمسية",
+   "نظارات",
+   "إكسسوارات"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 24.75,
+  "old_price": null,
+  "rating": 4.5,
+  "stock": 24,
+  "image": "/static/img/products/156.webp"
+ },
+ {
+  "id": 157,
+  "name": "نظارة حفلات Fashion Fun",
+  "name_en": "Party Glasses",
+  "brand": "Fashion Fun",
+  "category": "sunglasses",
+  "category_ar": "نظارات شمسية",
+  "description": "مصممة لإضافة لمسة مرحة ومميزة إلى ملابسك في الحفلات والاحتفالات. تأتي بإطارات ملونة وفريدة لتلفت الأنظار في مناسباتك.",
+  "tags": [
+   "نظارات حفلات",
+   "نظارات",
+   "حفلات",
+   "إكسسوارات"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "مناسبات"
+  ],
+  "price": 14.25,
+  "old_price": 16.0,
+  "rating": 2.8,
+  "stock": 86,
+  "image": "/static/img/products/157.webp"
+ },
+ {
+  "id": 158,
+  "name": "نظارة شمسية Fashion Shades",
+  "name_en": "Sunglasses",
+  "brand": "Fashion Shades",
+  "category": "sunglasses",
+  "category_ar": "نظارات شمسية",
+  "description": "تقدم هذه النظارة تصميماً كلاسيكياً وبسيطاً يركز على الوظائف الأساسية لحماية العينين من الأشعة فوق البنفسجية. تحافظ على مظهر خالد ومناسب لكل الأوقات.",
+  "tags": [
+   "نظارات شمسية",
+   "نظارات",
+   "حماية العيون",
+   "إكسسوارات"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "يومي",
+   "سفر"
+  ],
+  "price": 16.25,
+  "old_price": null,
+  "rating": 3.0,
+  "stock": 27,
+  "image": "/static/img/products/158.webp"
+ },
+ {
+  "id": 159,
+  "name": "آيباد ميني 2021 لون Starlight من Apple",
+  "name_en": "iPad Mini 2021 Starlight",
+  "brand": "Apple",
+  "category": "tablets",
+  "category_ar": "أجهزة لوحية",
+  "description": "جهاز لوحي مدمج وقوي من أפל بشاشة ريتينا مذهلة وشريحة قوية من سلسلة A. يوفر تجربة استخدام متميزة وأداءً عالياً.",
+  "tags": [
+   "آيباد",
+   "تابلت",
+   "أبل",
+   "إلكترونيات"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "عمل",
+   "يومي"
+  ],
+  "price": 354.5,
+  "old_price": null,
+  "rating": 3.2,
+  "stock": 47,
+  "image": "/static/img/products/159.webp"
+ },
+ {
+  "id": 160,
+  "name": "سامسونج جالاكسي تاب إس 8 بلس رمادي",
+  "name_en": "Samsung Galaxy Tab S8 Plus Grey",
+  "brand": "Samsung",
+  "category": "tablets",
+  "category_ar": "أجهزة لوحية",
+  "description": "جهاز لوحي عالي الأداء من سامسونج بشاشة AMOLED كبيرة ومعالج قوي مع دعم قلم S Pen. مثالي للإنتاجية والترفيه.",
+  "tags": [
+   "سامسونج",
+   "تابلت",
+   "جالاكسي",
+   "إلكترونيات"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "عمل",
+   "يومي"
+  ],
+  "price": 425.5,
+  "old_price": 490.75,
+  "rating": 4.7,
+  "stock": 62,
+  "image": "/static/img/products/160.webp"
+ },
+ {
+  "id": 161,
+  "name": "سامسونج جالاكسي تاب أبيض",
+  "name_en": "Samsung Galaxy Tab White",
+  "brand": "Samsung",
+  "category": "tablets",
+  "category_ar": "أجهزة لوحية",
+  "description": "جهاز لوحي أنيق ومتعدد الاستخدامات من سامسونج بلون أبيض جذاب. يتميز بشاشة نابضة بالحياة وبطارية تدوم طويلاً لتلبية مهامك اليومية.",
+  "tags": [
+   "سامسونج",
+   "تابلت",
+   "جهاز لوحي",
+   "إلكترونيات"
+  ],
+  "audience": "الجميع",
+  "occasions": [
+   "المنزل",
+   "يومي"
+  ],
+  "price": 248.25,
+  "old_price": 303.5,
+  "rating": 3.7,
+  "stock": 92,
+  "image": "/static/img/products/161.webp"
+ },
+ {
+  "id": 162,
+  "name": "فستان أزرق أنيق",
+  "name_en": "Blue Frock",
+  "brand": "",
+  "category": "tops",
+  "category_ar": "بلايز نسائية",
+  "description": "فستان ساحر وأنيق بمقاسات مريحة ولون أزرق حيوي يناسب مختلف المناسبات. يضفي لمسة من الرقي والجمال على خزانة ملابسك.",
+  "tags": [
+   "فستان أزرق",
+   "ملابس نسائية",
+   "فساتين",
+   "سهرة"
+  ],
+  "audience": "نساء",
+  "occasions": [
+   "مناسبات",
+   "يومي"
+  ],
+  "price": 21.25,
+  "old_price": 24.25,
+  "rating": 4.2,
+  "stock": 52,
+  "image": "/static/img/products/162.webp"
+ },
+ {
+  "id": 163,
+  "name": "فستان صيفي للبنات",
+  "name_en": "Girl Summer Dress",
+  "brand": "",
+  "category": "tops",
+  "category_ar": "بلايز نسائية",
+  "description": "فستان لطيف وخفيف مصمم خصيصاً لأيام الطقس الدافئ بطبعات مرحة وقماش خفيف الوزن. مثالي للحفاظ على الانتعاش والأناقة طوال فصل الصيف.",
+  "tags": [
+   "فستان صيفي",
+   "ملابس أطفال",
+   "بنات",
+   "صيف"
+  ],
+  "audience": "نساء",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 14.25,
+  "old_price": 17.75,
+  "rating": 4.8,
+  "stock": 43,
+  "image": "/static/img/products/163.webp"
+ },
+ {
+  "id": 164,
+  "name": "فستان رمادي عصري",
+  "name_en": "Gray Dress",
+  "brand": "",
+  "category": "tops",
+  "category_ar": "بلايز نسائية",
+  "description": "خيار متعدد الاستخدامات وأنيق بمقاس مريح ولون رمادي محايد يمكن تنسيقه مع إطلالات مختلفة. يعد قطعة أساسية في خزانة ملابس كل مهتمة بالموضة.",
+  "tags": [
+   "فستان رمادي",
+   "ملابس نسائية",
+   "فساتين",
+   "موضة"
+  ],
+  "audience": "نساء",
+  "occasions": [
+   "عمل",
+   "يومي"
+  ],
+  "price": 24.75,
+  "old_price": 28.75,
+  "rating": 2.7,
+  "stock": 55,
+  "image": "/static/img/products/164.webp"
+ },
+ {
+  "id": 165,
+  "name": "فستان قصير عصري",
+  "name_en": "Short Frock",
+  "brand": "",
+  "category": "tops",
+  "category_ar": "بلايز نسائية",
+  "description": "فستان قصير بتصميم مرح وعصري يجمع بين الأناقة والراحة لإطلالة جذابة. مثالي للنزهات الكاجوال أو المناسبات الخاصة.",
+  "tags": [
+   "فستان قصير",
+   "ملابس نسائية",
+   "فساتين",
+   "سهرة"
+  ],
+  "audience": "نساء",
+  "occasions": [
+   "مناسبات",
+   "يومي"
+  ],
+  "price": 17.75,
+  "old_price": 20.5,
+  "rating": 3.2,
+  "stock": 22,
+  "image": "/static/img/products/165.webp"
+ },
+ {
+  "id": 166,
+  "name": "فستان كاروهات Tartan",
+  "name_en": "Tartan Dress",
+  "brand": "",
+  "category": "tops",
+  "category_ar": "بلايز نسائية",
+  "description": "فستان بتصميم كاروهات تقليدي يضفي لمسة كلاسيكية متطورة على إطلالتك الشتوية والخريفية. يتميز بسحر تقليدي يعزز من دفء وأناقة مظهرك.",
+  "tags": [
+   "فستان كاروهات",
+   "ملابس شتوية",
+   "فساتين",
+   "شتوي"
+  ],
+  "audience": "نساء",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 28.25,
+  "old_price": 32.5,
+  "rating": 4.0,
+  "stock": 73,
+  "image": "/static/img/products/166.webp"
+ },
+ {
+  "id": 172,
+  "name": "حقيبة يد نسائية زرقاء Fashionista",
+  "name_en": "Blue Women's Handbag",
+  "brand": "Fashionista",
+  "category": "womens-bags",
+  "category_ar": "حقائب نسائية",
+  "description": "إكسسوار أنيق وواسع للاستخدام اليومي بلون أزرق حيوي مع جيوب متعددة. تجمع الحقيبة بين المצאقة والعملية لتلبي احتياجاتك.",
+  "tags": [
+   "حقيبة نسائية",
+   "حقائب يد",
+   "موضة",
+   "إكسسوارات"
+  ],
+  "audience": "نساء",
+  "occasions": [
+   "يومي",
+   "عمل"
+  ],
+  "price": 35.5,
+  "old_price": 43.25,
+  "rating": 2.9,
+  "stock": 76,
+  "image": "/static/img/products/172.webp"
+ },
+ {
+  "id": 173,
+  "name": "حقيبة جلدية نسائية Heshe",
+  "name_en": "Heshe Women's Leather Bag",
+  "brand": "Heshe",
+  "category": "womens-bags",
+  "category_ar": "حقائب نسائية",
+  "description": "حقيبة جلدية فاخرة وعالية الجودة مصممة خصيصاً للمرأة العصرية الأنيقة. تتميز بتصميم كلاسيكي متين يضمن لك استخداماً عملياً ومتنوعاً.",
+  "tags": [
+   "حقيبة جلد",
+   "شنط نسائية",
+   "جلد طبيعي",
+   "إكسسوارات"
+  ],
+  "audience": "نساء",
+  "occasions": [
+   "عمل",
+   "يومي",
+   "هدية"
+  ],
+  "price": 92.25,
+  "old_price": null,
+  "rating": 4.9,
+  "stock": 99,
+  "image": "/static/img/products/173.webp"
+ },
+ {
+  "id": 174,
+  "name": "حقيبة نسائية فاخرة Prada",
+  "name_en": "Prada Women Bag",
+  "brand": "Prada",
+  "category": "womens-bags",
+  "category_ar": "حقائب نسائية",
+  "description": "حقيبة مصممة شهيرة تنضح بالفخامة والأناقة وتحمل شعار برادا المميز بدقة متناهية. تعد قطعة إكسسوار بارزة ومثالية لعشاق الموضة.",
+  "tags": [
+   "حقيبة برادا",
+   "شنط ماركات",
+   "فاخرة",
+   "إكسسوارات"
+  ],
+  "audience": "نساء",
+  "occasions": [
+   "مناسبات",
+   "هدية"
+  ],
+  "price": 425.5,
+  "old_price": 495.25,
+  "rating": 2.7,
+  "stock": 75,
+  "image": "/static/img/products/174.webp"
+ },
+ {
+  "id": 175,
+  "name": "حقيبة ظهر جلد صناعي أبيض Urban Chic",
+  "name_en": "White Faux Leather Backpack",
+  "brand": "Urban Chic",
+  "category": "womens-bags",
+  "category_ar": "حقائب نسائية",
+  "description": "حقيبة ظهر عملية وعصرية للمرأة الحضرية بتصميم أبيض أنيق ومساحة تخزين وفيرة. مثالية للإطلالات الكاجوال وأثناء التنقل والحركة.",
+  "tags": [
+   "حقيبة ظهر",
+   "شنطة ظهر",
+   "جلد صناعي",
+   "إكسسوارات"
+  ],
+  "audience": "نساء",
+  "occasions": [
+   "يومي",
+   "سفر"
+  ],
+  "price": 28.25,
+  "old_price": 33.25,
+  "rating": 3.4,
+  "stock": 39,
+  "image": "/static/img/products/175.webp"
+ },
+ {
+  "id": 176,
+  "name": "حقيبة يد نسائية سوداء Elegance Collection",
+  "name_en": "Women Handbag Black",
+  "brand": "Elegance Collection",
+  "category": "womens-bags",
+  "category_ar": "حقائب نسائية",
+  "description": "حقيبة يد سوداء كلاسيكية وعملية تتناسب مع مختلف الإطلالات. تتميز بتصميم خالد يجعلها قطعة أساسية في خزانة كل سيدة.",
+  "tags": [
+   "حقيبة نسائية",
+   "شنطة سوداء",
+   "اكسسوارات نسائية",
+   "حقائب يد"
+  ],
+  "audience": "نساء",
+  "occasions": [
+   "يومي",
+   "عمل"
+  ],
+  "price": 42.5,
+  "old_price": 48.0,
+  "rating": 2.9,
+  "stock": 11,
+  "image": "/static/img/products/176.webp"
+ },
+ {
+  "id": 177,
+  "name": "فستان سهرة نسائي أسود",
+  "name_en": "Black Women's Gown",
+  "brand": "",
+  "category": "womens-dresses",
+  "category_ar": "فساتين",
+  "description": "فستان سهرة أسود أنيق وبتصميم خالد يناسب المناسبات الرسمية والحفلات الخاصة. يمنحك مظهراً راقياً ينبض بالفخامة والأناقة.",
+  "tags": [
+   "فستان سهرة",
+   "فستان أسود",
+   "ملابس نسائية",
+   "فساتين رسمية"
+  ],
+  "audience": "نساء",
+  "occasions": [
+   "مناسبات"
+  ],
+  "price": 92.25,
+  "old_price": 103.0,
+  "rating": 3.6,
+  "stock": 25,
+  "image": "/static/img/products/177.webp"
+ },
+ {
+  "id": 178,
+  "name": "مشد جلدي مع تنورة",
+  "name_en": "Corset Leather With Skirt",
+  "brand": "",
+  "category": "womens-dresses",
+  "category_ar": "فساتين",
+  "description": "طقم جريء يجمع بين مشد جلدي أنيق وتنورة متطابقة لإطلالة عصرية ومميزة. مثالي للباحثات عن التميز وترك انطباع فريد في أي فعالية.",
+  "tags": [
+   "مشد جلدي",
+   "تنورة نسائية",
+   "ملابس نسائية",
+   "أزياء عصرية"
+  ],
+  "audience": "نساء",
+  "occasions": [
+   "مناسبات"
+  ],
+  "price": 63.75,
+  "old_price": 76.25,
+  "rating": 3.0,
+  "stock": 30,
+  "image": "/static/img/products/178.webp"
+ },
+ {
+  "id": 179,
+  "name": "مشد مع تنورة سوداء",
+  "name_en": "Corset With Black Skirt",
+  "brand": "",
+  "category": "womens-dresses",
+  "category_ar": "فساتين",
+  "description": "طقم أنيق ومتعدد الاستخدامات يجمع بين مشد عصري وتنورة سوداء كلاسيكية. يوفر لك مظهراً منسقاً ومواكباً للموضة لمختلف المناسبات.",
+  "tags": [
+   "مشد نسائي",
+   "تنورة سوداء",
+   "ملابس نسائية",
+   "طقم نسائي"
+  ],
+  "audience": "نساء",
+  "occasions": [
+   "يومي",
+   "مناسبات"
+  ],
+  "price": 56.75,
+  "old_price": 66.75,
+  "rating": 4.5,
+  "stock": 33,
+  "image": "/static/img/products/179.webp"
+ },
+ {
+  "id": 180,
+  "name": "فستان بنقشة البازلاء",
+  "name_en": "Dress Pea",
+  "brand": "",
+  "category": "womens-dresses",
+  "category_ar": "فساتين",
+  "description": "فستان أنيق ومريح يتميز بنقشة البازلاء المرحة التي تضفي لمسة حيوية على خزانتك. يعتبر خياراً رائعاً للاستخدام اليومي والخروج الكاجوال.",
+  "tags": [
+   "فستان كاجوال",
+   "فستان منقوش",
+   "ملابس نسائية",
+   "فستان صيفي"
+  ],
+  "audience": "نساء",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 35.5,
+  "old_price": 43.0,
+  "rating": 4.9,
+  "stock": 6,
+  "image": "/static/img/products/180.webp"
+ },
+ {
+  "id": 181,
+  "name": "بدلة Marni حمراء وسوداء",
+  "name_en": "Marni Red & Black Suit",
+  "brand": "",
+  "category": "womens-dresses",
+  "category_ar": "فساتين",
+  "description": "طقم بدلة راقٍ يجمع بين درجات اللونين الأحمر والأسود لإطلالة واثقة وجريئة. يعكس تصميماً عصرياً ومواكباً لأحدث صيحات الموضة.",
+  "tags": [
+   "بدلة نسائية",
+   "طقم أحمر وأسود",
+   "ملابس رسمية",
+   "أزياء نسائية"
+  ],
+  "audience": "نساء",
+  "occasions": [
+   "عمل",
+   "مناسبات"
+  ],
+  "price": 127.5,
+  "old_price": 157.5,
+  "rating": 4.5,
+  "stock": 62,
+  "image": "/static/img/products/181.webp"
+ },
+ {
+  "id": 182,
+  "name": "قرط كريستال أخضر",
+  "name_en": "Green Crystal Earring",
+  "brand": "",
+  "category": "womens-jewellery",
+  "category_ar": "مجوهرات",
+  "description": "قرط مبهر يتميز بحجر كريستال أخضر نابض بالحياة وبتصميم كلاسيكي جذاب. يضيف لمسة من الأناقة على إطلالتك في المناسبات الرسمية والخاصة.",
+  "tags": [
+   "أقراط نسائية",
+   "مجوهرات كريستال",
+   "اكسسوارات نسائية",
+   "حلق أخضر"
+  ],
+  "audience": "نساء",
+  "occasions": [
+   "مناسبات"
+  ],
+  "price": 21.25,
+  "old_price": 25.0,
+  "rating": 4.0,
+  "stock": 54,
+  "image": "/static/img/products/182.webp"
+ },
+ {
+  "id": 183,
+  "name": "قرط بيضاوي أخضر",
+  "name_en": "Green Oval Earring",
+  "brand": "",
+  "category": "womens-jewellery",
+  "category_ar": "مجوهرات",
+  "description": "قرط أنيق ومتعدد الاستخدامات بتصميم بيضاوي فريد يمنحك إطلالة بارزة. لونه الأخضر وتصميمه المعاصر يجعلاه قطعة مميزة لمختلف الأوقات.",
+  "tags": [
+   "أقراط بيضاوية",
+   "اكسسوارات نسائية",
+   "مجوهرات",
+   "حلق نسائي"
+  ],
+  "audience": "نساء",
+  "occasions": [
+   "يومي",
+   "مناسبات"
+  ],
+  "price": 17.75,
+  "old_price": 21.0,
+  "rating": 3.6,
+  "stock": 73,
+  "image": "/static/img/products/183.webp"
+ },
+ {
+  "id": 184,
+  "name": "قرط استوائي",
+  "name_en": "Tropical Earring",
+  "brand": "",
+  "category": "womens-jewellery",
+  "category_ar": "مجوهرات",
+  "description": "قرط ممتع ومرح مستوحى من الطبيعة الاستوائية بألوان نابضة بالحياة وتصميم حيوي. مثالي لإضافة لمسة صيفية منعشة إلى مظهرك اليومي.",
+  "tags": [
+   "أقراط صيفية",
+   "اكسسوارات استوائية",
+   "حلق ملون",
+   "مجوهرات نسائية"
+  ],
+  "audience": "نساء",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 14.25,
+  "old_price": null,
+  "rating": 4.4,
+  "stock": 1,
+  "image": "/static/img/products/184.webp"
+ },
+ {
+  "id": 185,
+  "name": "شبشب أسود وبني Comfort Trends",
+  "name_en": "Black & Brown Slipper",
+  "brand": "Comfort Trends",
+  "category": "womens-shoes",
+  "category_ar": "أحذية نسائية",
+  "description": "شبشب مريح وأنيق للاستخدام اليومي يجمع بين اللونين الأسود والبني بتناغم تام. يمنحك شعوراً بالاسترخاء مع لمسة إضافية من الأناقة المنزلية.",
+  "tags": [
+   "شبشب نسائي",
+   "حذاء منزلي",
+   "احذية مريحة",
+   "Comfort Trends"
+  ],
+  "audience": "نساء",
+  "occasions": [
+   "المنزل",
+   "يومي"
+  ],
+  "price": 14.25,
+  "old_price": null,
+  "rating": 2.5,
+  "stock": 3,
+  "image": "/static/img/products/185.webp"
+ },
+ {
+  "id": 186,
+  "name": "حذاء كعب عالي Calvin Klein",
+  "name_en": "Calvin Klein Heel Shoes",
+  "brand": "Calvin Klein",
+  "category": "womens-shoes",
+  "category_ar": "أحذية نسائية",
+  "description": "أحذية بكعب عالٍ تتميز بالأناقة والرقي من ماركة كالفن كلاين المصممة خصيصاً للمناسبات الرسمية. صُممت بتصميم كلاسيكي ومواد عالية الجودة لتكمل إطلالتك الفاخرة.",
+  "tags": [
+   "كعب عالي",
+   "حذاء رسمي",
+   "Calvin Klein",
+   "احذية نسائية"
+  ],
+  "audience": "نساء",
+  "occasions": [
+   "مناسبات",
+   "عمل"
+  ],
+  "price": 56.75,
+  "old_price": null,
+  "rating": 4.9,
+  "stock": 93,
+  "image": "/static/img/products/186.webp"
+ },
+ {
+  "id": 187,
+  "name": "حذاء نسائي ذهبي Fashion Diva",
+  "name_en": "Golden Shoes Woman",
+  "brand": "Fashion Diva",
+  "category": "womens-shoes",
+  "category_ar": "أحذية نسائية",
+  "description": "حذاء ذهبي اللون يعد الخيار الأمثل لإضفاء لمسة ساحرة ومبهرة على مناسباتك الخاصة. يجمع بين درجة اللون الذهبي الجذابة والتصميم العصري الفاخر.",
+  "tags": [
+   "حذاء ذهبي",
+   "احذية سهرة",
+   "Fashion Diva",
+   "حذاء نسائي"
+  ],
+  "audience": "نساء",
+  "occasions": [
+   "مناسبات"
+  ],
+  "price": 35.5,
+  "old_price": 41.25,
+  "rating": 3.3,
+  "stock": 88,
+  "image": "/static/img/products/187.webp"
+ },
+ {
+  "id": 188,
+  "name": "حذاء Pampi",
+  "name_en": "Pampi Shoes",
+  "brand": "Pampi",
+  "category": "womens-shoes",
+  "category_ar": "أحذية نسائية",
+  "description": "أحذية بامبي توفر مزيجاً مثالياً بين الراحة والأناقة للاستخدام اليومي. بتصميمها المتنوع، تناسب مختلف الإطلالات الكاجوال وتمنحك مظهراً مريحاً وعصرياً.",
+  "tags": [
+   "حذاء كاجوال",
+   "Pampi",
+   "احذية يومية",
+   "حذاء مريح"
+  ],
+  "audience": "نساء",
+  "occasions": [
+   "يومي"
+  ],
+  "price": 21.25,
+  "old_price": 24.75,
+  "rating": 3.0,
+  "stock": 49,
+  "image": "/static/img/products/188.webp"
+ },
+ {
+  "id": 189,
+  "name": "حذاء أحمر Fashion Express",
+  "name_en": "Red Shoes",
+  "brand": "Fashion Express",
+  "category": "womens-shoes",
+  "category_ar": "أحذية نسائية",
+  "description": "حذاء أحمر نابض بالحياة يضفي جرأة وتميزاً على مظهرك العام بفضل لونه الجذاب. سواء لحفلة أو لخروجة عادية، يمنح هذا الحذاء خزانتك لمسة لونية مميزة.",
+  "tags": [
+   "حذاء أحمر",
+   "احذية حفلات",
+   "Fashion Express",
+   "حذاء نسائي"
+  ],
+  "audience": "نساء",
+  "occasions": [
+   "يومي",
+   "مناسبات"
+  ],
+  "price": 24.75,
+  "old_price": 30.0,
+  "rating": 3.2,
+  "stock": 7,
+  "image": "/static/img/products/189.webp"
+ },
+ {
+  "id": 190,
+  "name": "ساعة IWC Ingenieur Automatic الفولاذية",
+  "name_en": "IWC Ingenieur Automatic Steel",
+  "brand": "IWC",
+  "category": "womens-watches",
+  "category_ar": "ساعات نسائية",
+  "description": "ساعة آي دبليو سي إنجينير الفولاذية هي قطعة فاخرة ومتينة مصممة لعشاق الساعات الراقيين. تتميز بإطار من الفولاذ المقاوم للصدأ وحركة آلية تجمع بين الدقة والأناقة.",
+  "tags": [
+   "ساعة نسائية",
+   "ساعة فاخرة",
+   "IWC",
+   "ساعات يد"
+  ],
+  "audience": "نساء",
+  "occasions": [
+   "عمل",
+   "مناسبات",
+   "هدية"
+  ],
+  "price": 3545.0,
+  "old_price": 3915.0,
+  "rating": 2.9,
+  "stock": 90,
+  "image": "/static/img/products/190.webp"
+ },
+ {
+  "id": 191,
+  "name": "ساعة Rolex Cellini Moonphase النسائية",
+  "name_en": "Rolex Cellini Moonphase",
+  "brand": "Rolex",
+  "category": "womens-watches",
+  "category_ar": "ساعات نسائية",
+  "description": "ساعة فاخرة تجمع بين حرفية الصنع العالية وتعقيد مراحل القمر لتضفي لمسة من الأناقة والتميز. تعتبر تحفة فنية حقيقية تعكس عراقة ماركة Rolex.",
+  "tags": [
+   "ساعات نسائية",
+   "ساعات فاخرة",
+   "Rolex",
+   "ساعات يد"
+  ],
+  "audience": "نساء",
+  "occasions": [
+   "مناسبات",
+   "هدية"
+  ],
+  "price": 11344.0,
+  "old_price": null,
+  "rating": 3.8,
+  "stock": 52,
+  "image": "/static/img/products/191.webp"
+ },
+ {
+  "id": 192,
+  "name": "ساعة Rolex Datejust النسائية",
+  "name_en": "Rolex Datejust Women",
+  "brand": "Rolex",
+  "category": "womens-watches",
+  "category_ar": "ساعات نسائية",
+  "description": "ساعة أيقونية مصممة خصيصاً للنساء بتصميم خالد ومميز يضم نافذة لعرض التاريخ. توفر هذه الساعة مزيجاً مثالياً يجمع بين الأناقة الكلاسيكية والعملية اليومية.",
+  "tags": [
+   "ساعات نسائية",
+   "Rolex",
+   "ساعات فاخرة",
+   "ساعات كلاسيكية"
+  ],
+  "audience": "نساء",
+  "occasions": [
+   "يومي",
+   "عمل",
+   "هدية"
+  ],
+  "price": 7799.0,
+  "old_price": 9278.0,
+  "rating": 2.9,
+  "stock": 4,
+  "image": "/static/img/products/192.webp"
+ },
+ {
+  "id": 193,
+  "name": "ساعة ذهبية نسائية Fashion Gold",
+  "name_en": "Watch Gold for Women",
+  "brand": "Fashion Gold",
+  "category": "womens-watches",
+  "category_ar": "ساعات نسائية",
+  "description": "إكسسوار راقٍ يجمع بين الفخامة والأناقة العصرية لتتألقي في كل مناسبة. تتميز بهيكل مطلي بالذهب وتصميم أنيق يضفي لمسة من الجاذبية على إطلالتك.",
+  "tags": [
+   "ساعات ذهبية",
+   "ساعات نسائية",
+   "إكسسوارات نسائية",
+   "ساعات يد"
+  ],
+  "audience": "نساء",
+  "occasions": [
+   "مناسبات",
+   "هدية"
+  ],
+  "price": 567.25,
+  "old_price": 694.75,
+  "rating": 4.2,
+  "stock": 0,
+  "image": "/static/img/products/193.webp"
+ },
+ {
+  "id": 194,
+  "name": "ساعة يد نسائية Fashion Co.",
+  "name_en": "Women's Wrist Watch",
+  "brand": "Fashion Co.",
+  "category": "womens-watches",
+  "category_ar": "ساعات نسائية",
+  "description": "ساعة يد عملية وعصرية تناسب الاستخدام اليومي بفضل تصميمها البسيط والأنيق. تأتي بسوار مريح يتناسب مع مختلف أنماط الملابس والإطلالات.",
+  "tags": [
+   "ساعات نسائية",
+   "ساعات يومية",
+   "ساعات يد",
+   "إكسسوارات"
+  ],
+  "audience": "نساء",
+  "occasions": [
+   "يومي",
+   "عمل"
+  ],
+  "price": 92.25,
+  "old_price": 105.5,
+  "rating": 3.5,
+  "stock": 12,
+  "image": "/static/img/products/194.webp"
+ }
+]

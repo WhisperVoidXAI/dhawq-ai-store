@@ -1,0 +1,121 @@
+{
+ "weights": {
+  "als": 0.5,
+  "itemknn": 2.0,
+  "content": 0.0,
+  "popular": 2.0
+ },
+ "validation_top": [
+  {
+   "ndcg": 0.2306,
+   "weights": {
+    "als": 0.5,
+    "itemknn": 2.0,
+    "content": 0.0,
+    "popular": 2.0
+   }
+  },
+  {
+   "ndcg": 0.2293,
+   "weights": {
+    "als": 0.0,
+    "itemknn": 0.5,
+    "content": 0.0,
+    "popular": 0.5
+   }
+  },
+  {
+   "ndcg": 0.2293,
+   "weights": {
+    "als": 0.0,
+    "itemknn": 1.0,
+    "content": 0.0,
+    "popular": 1.0
+   }
+  },
+  {
+   "ndcg": 0.2293,
+   "weights": {
+    "als": 0.0,
+    "itemknn": 2.0,
+    "content": 0.0,
+    "popular": 2.0
+   }
+  },
+  {
+   "ndcg": 0.2292,
+   "weights": {
+    "als": 1.0,
+    "itemknn": 0.5,
+    "content": 0.0,
+    "popular": 1.0
+   }
+  }
+ ],
+ "test": {
+  "users": 405,
+  "popular": {
+   "recall": 0.2258,
+   "ndcg": 0.135,
+   "hit_rate": 0.3358,
+   "coverage": 0.087
+  },
+  "content": {
+   "recall": 0.2411,
+   "ndcg": 0.1365,
+   "hit_rate": 0.3136,
+   "coverage": 0.967
+  },
+  "itemknn": {
+   "recall": 0.4007,
+   "ndcg": 0.2344,
+   "hit_rate": 0.5037,
+   "coverage": 0.739
+  },
+  "als": {
+   "recall": 0.3372,
+   "ndcg": 0.1864,
+   "hit_rate": 0.4247,
+   "coverage": 0.842
+  },
+  "hybrid": {
+   "recall": 0.4075,
+   "ndcg": 0.2578,
+   "hit_rate": 0.5185,
+   "coverage": 0.647
+  },
+  "hybrid_diverse": {
+   "recall": 0.3919,
+   "ndcg": 0.2523,
+   "hit_rate": 0.516,
+   "coverage": 0.587
+  }
+ },
+ "ab_test": {
+  "control": {
+   "ctr": 0.7139,
+   "clicks_per_visit": 1.315,
+   "conversion": 0.1461,
+   "revenue_per_visit": 3.67
+  },
+  "treatment": {
+   "ctr": 0.8926,
+   "clicks_per_visit": 2.156,
+   "conversion": 0.2468,
+   "revenue_per_visit": 10.9
+  },
+  "uplift": {
+   "ctr": 25.0,
+   "clicks_per_visit": 64.0,
+   "conversion": 68.9,
+   "revenue_per_visit": 197.0
+  },
+  "visits_per_arm": 8800
+ },
+ "k": 10,
+ "split": {
+  "validation": "days 71-80 (train 1-70)",
+  "test": "days 81-90 (train 1-80)"
+ },
+ "generated_at": 1797893229
+}
